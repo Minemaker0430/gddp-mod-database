@@ -1137,7 +1137,7 @@
         "year": 2022,
         "levelIDs": [69601365, 8469744, 5875660, 29917082, 10505306, 61997741]
     }],
-    "database-version": 260,
+    "database-version": 265,
     "level-data": {
         "65765662": {
             "name": "iS",
@@ -1197,7 +1197,7 @@
             "name": "Ratio Circles",
             "difficulty": 0,
             "skillsets": ["wave"],
-            "startpos-copy": 0
+            "startpos-copy": 102989236
         },
         "80433444": {
             "name": "MAYMORY",
@@ -1221,7 +1221,7 @@
             "name": "Star Road",
             "difficulty": 0,
             "skillsets": ["learny"],
-            "startpos-copy": 0
+            "startpos-copy": 110233843
         },
         "27143567": {
             "name": "Voyager",
@@ -1239,13 +1239,13 @@
             "name": "anasthasia",
             "difficulty": 0,
             "skillsets": ["fast-paced"],
-            "startpos-copy": 0
+            "startpos-copy": 102991961
         },
         "76821414": {
             "name": "Zircon",
             "difficulty": 0,
             "skillsets": ["overall"],
-            "startpos-copy": 0
+            "startpos-copy": 90003237
         },
         "7116121": {
             "name": "Problematic",
@@ -1323,7 +1323,7 @@
             "name": "Raven",
             "difficulty": 0,
             "skillsets": ["fast-paced"],
-            "startpos-copy": 0
+            "startpos-copy": 110234227
         },
         "76799716": {
             "name": "Virtualization",
@@ -1455,7 +1455,7 @@
             "name": "Chaoz Impact",
             "difficulty": 0,
             "skillsets": ["overall"],
-            "startpos-copy": 0
+            "startpos-copy": 89984500
         },
         "15619194": {
             "name": "Motion",
@@ -3153,7 +3153,7 @@
             "name": "MELTDOWN",
             "difficulty": 5,
             "skillsets": ["overall"],
-            "startpos-copy": 0
+            "startpos-copy": 94446919
         },
         "92782493": {
             "name": "BLACKLIGHTS",
@@ -3195,7 +3195,7 @@
             "name": "Miscellaneous Memory",
             "difficulty": 5,
             "skillsets": ["memory"],
-            "startpos-copy": 0
+            "startpos-copy": 119898602
         },
         "71728635": {
             "name": "Helios",
@@ -3327,7 +3327,7 @@
             "name": "Artificial Dream",
             "difficulty": 5,
             "skillsets": ["flow", "timings"],
-            "startpos-copy": 0
+            "startpos-copy": 94446931
         },
         "18697406": {
             "name": "Retention",
@@ -3369,7 +3369,7 @@
             "name": "Daydream",
             "difficulty": 5,
             "skillsets": ["fast-paced"],
-            "startpos-copy": 0
+            "startpos-copy": 94447442
         },
         "88940074": {
             "name": "Wind Storm",
@@ -3411,7 +3411,7 @@
             "name": "Cat Planet",
             "difficulty": 5,
             "skillsets": ["wave"],
-            "startpos-copy": 0
+            "startpos-copy": 94448327
         },
         "83570278": {
             "name": "Totem",
@@ -6439,72 +6439,86 @@
         "67018065": {
             "name": "TENDO",
             "difficulty": 3,
-            "skillsets": ["fast-paced", "high-cps"]
+            "skillsets": ["fast-paced", "high-cps"],
+            "startpos-copy": 90099041
         },
         "75078198": {
             "name": "Heritage",
             "difficulty": 3,
-            "skillsets": ["wave"]
+            "skillsets": ["wave"],
+            "startpos-copy": 94402635
         },
         "37011750": {
             "name": "Hyperio Technia",
             "difficulty": 3,
-            "skillsets": ["fast-paced", "duals"]
+            "skillsets": ["fast-paced", "duals"],
+            "startpos-copy": 94387430
         },
         "65269826": {
             "name": "Arcane",
             "difficulty": 3,
-            "skillsets": ["fast-paced", "duals"]
+            "skillsets": ["fast-paced", "duals"],
+            "startpos-copy": 94408276
         },
         "9145341": {
             "name": "8o",
             "difficulty": 3,
-            "skillsets": ["ship", "timings"]
+            "skillsets": ["ship", "timings"],
+            "startpos-copy": 94388136
         },
         "82335470": {
             "name": "Hell Gate",
             "difficulty": 3,
-            "skillsets": ["nerve-control"]
+            "skillsets": ["nerve-control"],
+            "startpos-copy": 102716994
         },
         "81748963": {
             "name": "Through The Aether",
             "difficulty": 3,
-            "skillsets": ["wave", "chokepoints"]
+            "skillsets": ["wave", "chokepoints"],
+            "startpos-copy": 94386079
         },
         "13437081": {
             "name": "Firewall",
             "difficulty": 3,
-            "skillsets": ["timings"]
+            "skillsets": ["timings"],
+            "startpos-copy": 94402812
         },
         "18286611": {
             "name": "X Adventure",
             "difficulty": 3,
-            "skillsets": ["ship", "timings"]
+            "skillsets": ["ship", "timings"],
+            "startpos-copy": 94403971
         },
         "8237474": {
             "name": "Infrared",
             "difficulty": 3,
-            "skillsets": ["memory", "wave"]
+            "skillsets": ["memory", "wave"],
+            "startpos-copy": 0
         },
         "82749804": {
             "name": "Plummet",
             "difficulty": 3,
-            "skillsets": ["nerve-control"]
+            "skillsets": ["nerve-control"],
+            "startpos-copy": 95149367
         },
         "7054561": {
             "name": "Poltergeist",
             "difficulty": 3,
-            "skillsets": ["wave", "chokepoints"]
+            "skillsets": ["wave", "chokepoints"],
+            "startpos-copy": 94403972
         },
         "61067595": {
             "name": "Sleepless",
             "difficulty": 3,
-            "skillsets": ["nerve-control"]
+            "skillsets": ["nerve-control"],
+            "startpos-copy": {}
         },
         "57429286": {
             "name": "Expire",
             "difficulty": 3,
-            "skillsets": ["timings", "wave"]
+            "skillsets": ["timings", "wave"],
+            "startpos-copy": 94403975
         },
         "27721246": {
             "name": "Blast Furnace",
@@ -6527,42 +6541,50 @@
         "10288836": {
             "name": "Ultraviolet",
             "difficulty": 3,
-            "skillsets": ["overall"]
+            "skillsets": ["overall"],
+            "startpos-copy": 94403977
         },
         "10533089": {
             "name": "Pyromaniac",
             "difficulty": 3,
-            "skillsets": ["ship", "timings"]
+            "skillsets": ["ship", "timings"],
+            "startpos-copy": 94404058
         },
         "51489522": {
             "name": "Valhalla",
             "difficulty": 3,
-            "skillsets": ["fast-paced", "duals"]
+            "skillsets": ["fast-paced", "duals"],
+            "startpos-copy": 94405242
         },
         "57179323": {
             "name": "Whirlwind",
             "difficulty": 3,
-            "skillsets": ["fast-paced", "timings"]
+            "skillsets": ["fast-paced", "timings"],
+            "startpos-copy": 94405247
         },
         "7564845": {
             "name": "FuryDynamix",
             "difficulty": 3,
-            "skillsets": ["memory"]
+            "skillsets": ["memory"],
+            "startpos-copy": 94405249
         },
         "9819675": {
             "name": "The Caverns II",
             "difficulty": 3,
-            "skillsets": ["duals", "timings"]
+            "skillsets": ["duals", "timings"],
+            "startpos-copy": 94405251
         },
         "16272616": {
             "name": "Elements X",
             "difficulty": 3,
-            "skillsets": ["timings", "ship"]
+            "skillsets": ["timings", "ship"],
+            "startpos-copy": 94405253
         },
         "42208264": {
             "name": "Knocking Bird",
             "difficulty": 3,
-            "skillsets": ["duals", "fast-paced"]
+            "skillsets": ["duals", "fast-paced"],
+            "startpos-copy": 94407768
         },
         "23409681": {
             "name": "Galaxy Breaker",
@@ -6664,19 +6686,19 @@
             "name": "nowdead",
             "difficulty": 5,
             "skillsets": ["fast-paced", "wave"],
-            "startpos-copy": 0
+            "startpos-copy": 94448325
         },
         "36449129": {
             "name": "NecropoliX",
             "difficulty": 5,
             "skillsets": ["timings", "chokepoints"],
-            "startpos-copy": 0
+            "startpos-copy": 94448321
         },
         "64239577": {
             "name": "Ferrum Frenzy",
             "difficulty": 5,
             "skillsets": ["nerve-control"],
-            "startpos-copy": 0
+            "startpos-copy": 94447438
         },
         "39458641": {
             "name": "Awakening Hours",
@@ -6688,55 +6710,55 @@
             "name": "Reflective",
             "difficulty": 5,
             "skillsets": ["flow", "wave"],
-            "startpos-copy": 0
+            "startpos-copy": 94446944
         },
         "30219145": {
             "name": "HyperSonic",
             "difficulty": 5,
             "skillsets": ["overall"],
-            "startpos-copy": 0
+            "startpos-copy": 94446935
         },
         "60197839": {
             "name": "Precipitance",
             "difficulty": 5,
             "skillsets": ["overall"],
-            "startpos-copy": 0
+            "startpos-copy": 94436938
         },
         "32688321": {
             "name": "Incipient",
             "difficulty": 5,
             "skillsets": ["overall"],
-            "startpos-copy": 0
+            "startpos-copy": 94436935
         },
         "48454650": {
             "name": "Penombre",
             "difficulty": 5,
             "skillsets": ["overall"],
-            "startpos-copy": 0
+            "startpos-copy": 94436932
         },
         "76196489": {
             "name": "troll level",
             "difficulty": 5,
             "skillsets": ["memory"],
-            "startpos-copy": 0
+            "startpos-copy": 94435876
         },
         "51393047": {
             "name": "Doop",
             "difficulty": 5,
             "skillsets": ["ship", "wave"],
-            "startpos-copy": 0
+            "startpos-copy": 94451235
         },
         "62809982": {
             "name": "Thanatophobia",
             "difficulty": 5,
             "skillsets": ["timings"],
-            "startpos-copy": 0
+            "startpos-copy": 94451240
         },
         "75518661": {
             "name": "Make It Drop",
             "difficulty": 5,
             "skillsets": ["timings"],
-            "startpos-copy": 0
+            "startpos-copy": 94451244
         },
         "7174110": {
             "name": "The Ultimate Phase",
@@ -6748,7 +6770,7 @@
             "name": "Deception Dive",
             "difficulty": 5,
             "skillsets": ["nerve-control"],
-            "startpos-copy": 0
+            "startpos-copy": 94451253
         },
         "32920197": {
             "name": "Twisted Tranquility",
@@ -6760,13 +6782,13 @@
             "name": "Mandragora",
             "difficulty": 5,
             "skillsets": ["duals", "nerve-control"],
-            "startpos-copy": 0
+            "startpos-copy": 94451786
         },
         "48020496": {
             "name": "Volume",
             "difficulty": 5,
             "skillsets": ["wave", "ship"],
-            "startpos-copy": 0
+            "startpos-copy": 94451791
         },
         "90597607": {
             "name": "Le Midd Mapperoonies",
@@ -10143,7 +10165,7 @@
             "name": "Cyber Chaos",
             "difficulty": 4,
             "skillsets": ["timings"],
-            "startpos-copy": 0
+            "startpos-copy": 94407772
         },
         "36099108": {
             "name": "Pulsar",
@@ -10161,13 +10183,13 @@
             "name": "Titan Complex",
             "difficulty": 9,
             "skillsets": ["nerve-control"],
-            "startpos-copy": 0
+            "startpos-copy": 108038010
         },
         "40292513": {
             "name": "Spacial Rend",
             "difficulty": 9,
             "skillsets": ["overall"],
-            "startpos-copy": 0
+            "startpos-copy": 108091801
         },
         "91767011": {
             "name": "Ducky",
@@ -10533,13 +10555,13 @@
             "name": "Aronia",
             "difficulty": 10,
             "skillsets": ["duals", "timings"],
-            "startpos-copy": 0
+            "startpos-copy": 107373569
         },
         "73335285": {
             "name": "Static Ignition",
             "difficulty": 8,
             "skillsets": ["timings", "ship"],
-            "startpos-copy": 0
+            "startpos-copy": 108183965
         },
         "68848817": {
             "name": "moment",
@@ -10563,13 +10585,13 @@
             "name": "Misty Mountains",
             "difficulty": 5,
             "skillsets": ["timings", "nerve-control"],
-            "startpos-copy": 0
+            "startpos-copy": 119658126
         },
         "63433024": {
             "name": "reverence",
             "difficulty": 5,
             "skillsets": ["flow", "wave"],
-            "startpos-copy": 0
+            "startpos-copy": 94447429
         },
         "94861600": {
             "name": "Winterbliss",
@@ -10623,7 +10645,7 @@
             "name": "Breakout",
             "difficulty": 0,
             "skillsets": ["overall"],
-            "startpos-copy": 0
+            "startpos-copy": 115678790
         },
         "84815242": {
             "name": "U L T R A W I D E",
