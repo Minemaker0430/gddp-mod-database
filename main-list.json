@@ -1137,7 +1137,7 @@
         "year": 2022,
         "levelIDs": [69601365, 8469744, 5875660, 29917082, 10505306, 61997741]
     }],
-    "database-version": 265,
+    "database-version": 266,
     "level-data": {
         "65765662": {
             "name": "iS",
@@ -7858,7 +7858,7 @@
                 "timings": 2,
                 "wave": 1
             },
-            "startpos-copy": 0
+            "startpos-copy": 150604886
         },
         "72275079": {
             "name": "Bitcrunch",
@@ -11554,7 +11554,7 @@
                 "timings": 3,
                 "wave": 1
             },
-            "startpos-copy": 0
+            "startpos-copy": 150604966
         },
         "107020156": {
             "name": "windglass",
@@ -11608,7 +11608,7 @@
                 "timings": 1,
                 "wave": 3
             },
-            "startpos-copy": 0
+            "startpos-copy": 149646731
         },
         "118685630": {
             "name": "3AVNCNMOCT6",
