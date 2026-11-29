@@ -659,6 +659,13 @@
         }
     }],
     "monthly": [{
+        "name": "The City Pack",
+        "description": "Enter The City. (GDDP Monthly Pack for November 2026)",
+        "sprite": "DP_November",
+        "month": 11,
+        "year": 2026,
+        "levelIDs": [96705689, 110610038, 63744781, 17169423, 130845188, 94353238]
+    }, {
         "name": "The Disturbing Pack",
         "description": "EPILEPSY AND TYRPOPHPOBIA WARNING. (GDDP Monthly Pack for October 2026)",
         "sprite": "DP_October",
@@ -1137,12 +1144,13 @@
         "year": 2022,
         "levelIDs": [69601365, 8469744, 5875660, 29917082, 10505306, 61997741]
     }],
-    "database-version": 266,
+    "database-version": 273,
     "level-data": {
         "65765662": {
             "name": "iS",
             "difficulty": 0,
             "skillsets": ["overall"],
+            "showcase": "https://youtu.be/s5W48xNar6M",
             "xp": {
                 "chokepoints": 0,
                 "duals": 0,
@@ -1161,17 +1169,18 @@
             "name": "Speed Racer",
             "difficulty": 0,
             "skillsets": ["speed-changes"],
+            "showcase": "https://youtu.be/bffYYtjg4SA",
             "xp": {
-                "duals": 1,
-                "cps": 1,
-                "nerve": 1,
-                "wave": 0,
-                "ship": 2,
-                "memory": 2,
-                "fastPaced": 1,
                 "chokepoints": 1,
+                "duals": 1,
+                "fastPaced": 1,
+                "cps": 1,
+                "memory": 2,
+                "nerve": 1,
+                "ship": 2,
+                "swing": 0,
                 "timings": 1,
-                "swing": 0
+                "wave": 0
             },
             "startpos-copy": 89978848
         },
@@ -1179,17 +1188,18 @@
             "name": "STARPUNK",
             "difficulty": 0,
             "skillsets": ["nerve-control"],
+            "showcase": "https://youtu.be/6ZfgbODwsTI",
             "xp": {
+                "chokepoints": 1,
                 "duals": 0,
                 "fastPaced": 1,
-                "ship": 1,
-                "nerve": 3,
-                "wave": 2,
-                "timings": 2,
-                "chokepoints": 1,
                 "cps": 1,
                 "memory": 2,
-                "swing": 0
+                "nerve": 3,
+                "ship": 1,
+                "swing": 0,
+                "timings": 2,
+                "wave": 2
             },
             "startpos-copy": 89979607
         },
@@ -1203,17 +1213,18 @@
             "name": "MAYMORY",
             "difficulty": 0,
             "skillsets": ["memory"],
+            "showcase": "https://youtu.be/-TOx2tXJy1M",
             "xp": {
-                "timings": 1,
+                "chokepoints": 1,
                 "duals": 0,
-                "ship": 0,
+                "fastPaced": 0,
                 "cps": 1,
                 "memory": 3,
-                "wave": 2,
                 "nerve": 1,
-                "chokepoints": 1,
-                "fastPaced": 0,
-                "swing": 0
+                "ship": 0,
+                "swing": 0,
+                "timings": 1,
+                "wave": 2
             },
             "startpos-copy": 89979768
         },
@@ -1251,17 +1262,18 @@
             "name": "Problematic",
             "difficulty": 0,
             "skillsets": ["wave"],
+            "showcase": "https://youtu.be/RmVft20RSqc",
             "xp": {
-                "cps": 2,
-                "wave": 3,
                 "chokepoints": 2,
-                "nerve": 2,
-                "timings": 2,
                 "duals": 0,
                 "fastPaced": 2,
+                "cps": 2,
                 "memory": 2,
+                "nerve": 2,
                 "ship": 1,
-                "swing": 0
+                "swing": 0,
+                "timings": 2,
+                "wave": 3
             },
             "startpos-copy": 89984498
         },
@@ -1269,6 +1281,7 @@
             "name": "NODE",
             "difficulty": 0,
             "skillsets": ["memory"],
+            "showcase": "https://youtu.be/cPTIHzeBvFY",
             "xp": {
                 "chokepoints": 1,
                 "duals": 0,
@@ -1287,17 +1300,18 @@
             "name": "Tabasco",
             "difficulty": 0,
             "skillsets": ["overall"],
+            "showcase": "https://youtu.be/KxVDvsXnoR8",
             "xp": {
-                "cps": 2,
-                "timings": 2,
-                "ship": 1,
+                "chokepoints": 1,
                 "duals": 0,
                 "fastPaced": 2,
-                "wave": 1,
-                "nerve": 1,
+                "cps": 2,
                 "memory": 2,
-                "chokepoints": 1,
-                "swing": 0
+                "nerve": 1,
+                "ship": 1,
+                "swing": 0,
+                "timings": 2,
+                "wave": 1
             },
             "startpos-copy": 89980770
         },
@@ -1305,17 +1319,18 @@
             "name": "X",
             "difficulty": 0,
             "skillsets": ["overall"],
+            "showcase": "https://youtu.be/o-NgkLRo36E",
             "xp": {
-                "fastPaced": 2,
-                "nerve": 1,
                 "chokepoints": 2,
-                "cps": 1,
-                "timings": 2,
-                "wave": 1,
-                "ship": 2,
-                "memory": 2,
                 "duals": 2,
-                "swing": 0
+                "fastPaced": 2,
+                "cps": 1,
+                "memory": 2,
+                "nerve": 1,
+                "ship": 2,
+                "swing": 0,
+                "timings": 2,
+                "wave": 1
             },
             "startpos-copy": 89981888
         },
@@ -1335,17 +1350,18 @@
             "name": "Buried Angel",
             "difficulty": 0,
             "skillsets": ["gm-changes"],
+            "showcase": "https://youtu.be/ehf7mPwmkS8",
             "xp": {
+                "chokepoints": 1,
+                "duals": 2,
+                "fastPaced": 1,
                 "cps": 1,
-                "timings": 2,
+                "memory": 1,
                 "nerve": 2,
                 "ship": 2,
-                "fastPaced": 1,
-                "wave": 2,
-                "duals": 2,
-                "memory": 1,
-                "chokepoints": 1,
-                "swing": 0
+                "swing": 0,
+                "timings": 2,
+                "wave": 2
             },
             "startpos-copy": 89981892
         },
@@ -1353,17 +1369,18 @@
             "name": "weird",
             "difficulty": 0,
             "skillsets": ["ship", "wave"],
+            "showcase": "https://youtu.be/tV6pnWyVdso",
             "xp": {
-                "fastPaced": 2,
-                "nerve": 2,
-                "duals": 0,
-                "wave": 2,
-                "ship": 2,
-                "timings": 1,
-                "cps": 1,
                 "chokepoints": 1,
+                "duals": 0,
+                "fastPaced": 2,
+                "cps": 1,
                 "memory": 1,
-                "swing": 0
+                "nerve": 2,
+                "ship": 2,
+                "swing": 0,
+                "timings": 1,
+                "wave": 2
             },
             "startpos-copy": 103025222
         },
@@ -1377,17 +1394,18 @@
             "name": "Chromatique",
             "difficulty": 0,
             "skillsets": ["swing"],
+            "showcase": "https://youtu.be/vGmdqrluK38",
             "xp": {
-                "ship": 2,
-                "wave": 1,
                 "chokepoints": 2,
                 "duals": 0,
-                "cps": 1,
-                "timings": 2,
-                "nerve": 2,
                 "fastPaced": 1,
+                "cps": 1,
                 "memory": 2,
-                "swing": 3
+                "nerve": 2,
+                "ship": 2,
+                "swing": 3,
+                "timings": 2,
+                "wave": 1
             },
             "startpos-copy": 0
         },
@@ -1395,17 +1413,18 @@
             "name": "Death Moon",
             "difficulty": 0,
             "skillsets": ["nerve-control"],
+            "showcase": "https://youtu.be/qy4Lo5xmXqk",
             "xp": {
-                "memory": 2,
                 "chokepoints": 2,
-                "fastPaced": 2,
-                "wave": 3,
-                "timings": 2,
-                "cps": 1,
                 "duals": 2,
+                "fastPaced": 2,
+                "cps": 1,
+                "memory": 2,
                 "nerve": 3,
                 "ship": 1,
-                "swing": 0
+                "swing": 0,
+                "timings": 2,
+                "wave": 3
             },
             "startpos-copy": 89984497
         },
@@ -1413,17 +1432,18 @@
             "name": "Lucy",
             "difficulty": 0,
             "skillsets": ["swing"],
+            "showcase": "https://youtu.be/npMZfk1Bik8",
             "xp": {
-                "ship": 1,
-                "wave": 1,
                 "chokepoints": 1,
                 "duals": 0,
-                "cps": 1,
-                "timings": 2,
-                "nerve": 2,
                 "fastPaced": 2,
+                "cps": 1,
                 "memory": 2,
-                "swing": 3
+                "nerve": 2,
+                "ship": 1,
+                "swing": 3,
+                "timings": 2,
+                "wave": 1
             },
             "startpos-copy": 110233334
         },
@@ -1431,17 +1451,18 @@
             "name": "NothinG",
             "difficulty": 0,
             "skillsets": ["ship", "timings"],
+            "showcase": "https://youtu.be/t_QchhHQJAA",
             "xp": {
-                "fastPaced": 0,
-                "duals": 0,
-                "ship": 3,
-                "nerve": 2,
-                "timings": 2,
-                "cps": 2,
                 "chokepoints": 2,
+                "duals": 0,
+                "fastPaced": 0,
+                "cps": 2,
                 "memory": 1,
-                "wave": 2,
-                "swing": 0
+                "nerve": 2,
+                "ship": 3,
+                "swing": 0,
+                "timings": 2,
+                "wave": 2
             },
             "startpos-copy": 89979992
         },
@@ -1461,17 +1482,18 @@
             "name": "Motion",
             "difficulty": 0,
             "skillsets": ["overall"],
+            "showcase": "https://youtu.be/CNT7HSFbEAA",
             "xp": {
-                "memory": 1,
-                "timings": 2,
-                "nerve": 2,
-                "fastPaced": 2,
-                "ship": 1,
-                "duals": 2,
-                "wave": 2,
                 "chokepoints": 2,
+                "duals": 2,
+                "fastPaced": 2,
                 "cps": 2,
-                "swing": 0
+                "memory": 1,
+                "nerve": 2,
+                "ship": 1,
+                "swing": 0,
+                "timings": 2,
+                "wave": 2
             },
             "startpos-copy": 89984504
         },
@@ -1479,17 +1501,18 @@
             "name": "DeCode",
             "difficulty": 0,
             "skillsets": ["timings", "wave"],
+            "showcase": "https://youtu.be/E7MmnjTnu5k",
             "xp": {
+                "chokepoints": 2,
                 "duals": 0,
                 "fastPaced": 2,
-                "memory": 2,
-                "ship": 2,
-                "timings": 3,
-                "chokepoints": 2,
                 "cps": 2,
-                "wave": 2,
+                "memory": 2,
                 "nerve": 2,
-                "swing": 0
+                "ship": 2,
+                "swing": 0,
+                "timings": 3,
+                "wave": 2
             },
             "startpos-copy": 89984507
         },
@@ -1497,6 +1520,7 @@
             "name": "wowzers holy",
             "difficulty": 0,
             "skillsets": ["ship", "ball"],
+            "showcase": "https://youtu.be/HtDp72pWnjg",
             "xp": {
                 "chokepoints": 2,
                 "duals": 0,
@@ -1515,17 +1539,18 @@
             "name": "Fast N Spicy",
             "difficulty": 0,
             "skillsets": ["duals"],
+            "showcase": "https://youtu.be/RcT1iSHLIZw",
             "xp": {
-                "memory": 1,
-                "ship": 1,
-                "wave": 2,
-                "duals": 3,
-                "cps": 2,
-                "fastPaced": 2,
-                "nerve": 2,
-                "timings": 2,
                 "chokepoints": 2,
-                "swing": 0
+                "duals": 3,
+                "fastPaced": 2,
+                "cps": 2,
+                "memory": 1,
+                "nerve": 2,
+                "ship": 1,
+                "swing": 0,
+                "timings": 2,
+                "wave": 2
             },
             "startpos-copy": 94382515
         },
@@ -1533,17 +1558,18 @@
             "name": "Bloudeleuste",
             "difficulty": 0,
             "skillsets": ["nerve-control"],
+            "showcase": "https://youtu.be/uxaSVnGZYxs",
             "xp": {
-                "ship": 2,
-                "wave": 2,
                 "chokepoints": 1,
                 "duals": 1,
-                "cps": 1,
-                "timings": 2,
-                "nerve": 3,
                 "fastPaced": 2,
+                "cps": 1,
                 "memory": 1,
-                "swing": 0
+                "nerve": 3,
+                "ship": 2,
+                "swing": 0,
+                "timings": 2,
+                "wave": 2
             },
             "startpos-copy": 103034821
         },
@@ -1551,6 +1577,7 @@
             "name": "Collapse",
             "difficulty": 0,
             "skillsets": ["timings"],
+            "showcase": "https://youtu.be/ZtJwgRiKqC0",
             "xp": {
                 "chokepoints": 2,
                 "duals": 2,
@@ -1569,17 +1596,18 @@
             "name": "hell and heaven",
             "difficulty": 1,
             "skillsets": ["sp-best-level"],
+            "showcase": "https://www.youtube.com/watch?v=BPzm1KIKd1g",
             "xp": {
-                "timings": 3,
-                "fastPaced": 0,
                 "chokepoints": 3,
+                "duals": 0,
+                "fastPaced": 0,
                 "cps": 0,
                 "memory": 3,
-                "wave": 0,
                 "nerve": 3,
-                "duals": 0,
                 "ship": 3,
-                "swing": 0
+                "swing": 0,
+                "timings": 3,
+                "wave": 0
             },
             "startpos-copy": 90003244
         },
@@ -1593,6 +1621,7 @@
             "name": "COLOR CRUSHER",
             "difficulty": 1,
             "skillsets": ["memory"],
+            "showcase": "https://www.youtube.com/watch?v=XDs_r05cqvo",
             "xp": {
                 "chokepoints": 1,
                 "duals": 0,
@@ -1611,23 +1640,25 @@
             "name": "Mechanical Showdown",
             "difficulty": 1,
             "skillsets": ["moving-gp"],
+            "showcase": "https://www.youtube.com/watch?v=R5YBnPm8-fI",
             "startpos-copy": 90018892
         },
         "78079575": {
             "name": "Fratura",
             "difficulty": 1,
             "skillsets": ["wave", "timings"],
+            "showcase": "https://www.youtube.com/watch?v=B7QfpcY1V5U",
             "xp": {
-                "ship": 2,
-                "cps": 1,
-                "timings": 2,
                 "chokepoints": 1,
-                "nerve": 2,
-                "memory": 1,
-                "wave": 3,
                 "duals": 0,
                 "fastPaced": 2,
-                "swing": 0
+                "cps": 1,
+                "memory": 1,
+                "nerve": 2,
+                "ship": 2,
+                "swing": 0,
+                "timings": 2,
+                "wave": 3
             },
             "startpos-copy": 114142007
         },
@@ -1641,17 +1672,18 @@
             "name": "red dart",
             "difficulty": 1,
             "skillsets": ["wave", "learny"],
+            "showcase": "https://www.youtube.com/watch?v=WI1bpmUC_Hs",
             "xp": {
-                "ship": 0,
-                "duals": 2,
-                "wave": 3,
-                "fastPaced": 0,
-                "nerve": 1,
-                "timings": 1,
                 "chokepoints": 0,
-                "memory": 2,
+                "duals": 2,
+                "fastPaced": 0,
                 "cps": 1,
-                "swing": 0
+                "memory": 2,
+                "nerve": 1,
+                "ship": 0,
+                "swing": 0,
+                "timings": 1,
+                "wave": 3
             },
             "startpos-copy": 90003241
         },
@@ -1659,17 +1691,18 @@
             "name": "Sakupen Egg",
             "difficulty": 1,
             "skillsets": ["wave"],
+            "showcase": "https://www.youtube.com/watch?v=reUe6ZjfKl4",
             "xp": {
+                "chokepoints": 2,
+                "duals": 0,
                 "fastPaced": 2,
                 "cps": 1,
-                "chokepoints": 2,
                 "memory": 2,
                 "nerve": 1,
-                "wave": 2,
-                "timings": 2,
-                "duals": 0,
                 "ship": 2,
-                "swing": 0
+                "swing": 0,
+                "timings": 2,
+                "wave": 2
             },
             "startpos-copy": 90020179
         },
@@ -1677,17 +1710,18 @@
             "name": "Scarlet Smog",
             "difficulty": 1,
             "skillsets": ["flow"],
+            "showcase": "https://www.youtube.com/watch?v=AL0Ow0horMk",
             "xp": {
+                "chokepoints": 2,
+                "duals": 2,
+                "fastPaced": 2,
+                "cps": 2,
+                "memory": 2,
                 "nerve": 2,
                 "ship": 1,
-                "fastPaced": 2,
-                "memory": 2,
-                "duals": 2,
-                "wave": 0,
-                "cps": 2,
-                "chokepoints": 2,
+                "swing": 0,
                 "timings": 1,
-                "swing": 0
+                "wave": 0
             },
             "startpos-copy": 90018889
         },
@@ -1695,17 +1729,18 @@
             "name": "Silent ClubX Rebirth",
             "difficulty": 1,
             "skillsets": ["ship", "memory"],
+            "showcase": "https://www.youtube.com/watch?v=wqABeUffuZ8",
             "xp": {
-                "fastPaced": 2,
-                "wave": 2,
                 "chokepoints": 1,
-                "nerve": 1,
-                "timings": 2,
-                "ship": 3,
-                "cps": 2,
                 "duals": 0,
+                "fastPaced": 2,
+                "cps": 2,
                 "memory": 2,
-                "swing": 0
+                "nerve": 1,
+                "ship": 3,
+                "swing": 0,
+                "timings": 2,
+                "wave": 2
             },
             "startpos-copy": 114142725
         },
@@ -1713,23 +1748,25 @@
             "name": "Broken Reality",
             "difficulty": 1,
             "skillsets": ["wave"],
+            "showcase": "https://www.youtube.com/watch?v=qahlrM-5ZRA",
             "startpos-copy": 114143169
         },
         "7016598": {
             "name": "Speed of Light II",
             "difficulty": 1,
             "skillsets": ["overall"],
+            "showcase": "https://www.youtube.com/watch?v=cMYHsF46zBY",
             "xp": {
-                "fastPaced": 1,
-                "nerve": 1,
-                "memory": 2,
-                "wave": 2,
-                "timings": 2,
                 "chokepoints": 2,
                 "duals": 2,
+                "fastPaced": 1,
                 "cps": 1,
+                "memory": 2,
+                "nerve": 1,
                 "ship": 2,
-                "swing": 0
+                "swing": 0,
+                "timings": 2,
+                "wave": 2
             },
             "startpos-copy": 114174561
         },
@@ -1737,23 +1774,25 @@
             "name": "WELL RESTED",
             "difficulty": 1,
             "skillsets": ["nerve-control"],
+            "showcase": "https://www.youtube.com/watch?v=DQNwJfuswOM",
             "startpos-copy": 94384569
         },
         "76158198": {
             "name": "Gy",
             "difficulty": 1,
             "skillsets": ["timings", "memory"],
+            "showcase": "https://www.youtube.com/watch?v=opRORgtsKMc",
             "xp": {
-                "memory": 2,
-                "wave": 2,
                 "chokepoints": 2,
-                "ship": 2,
-                "cps": 2,
                 "duals": 2,
                 "fastPaced": 2,
-                "timings": 2,
+                "cps": 2,
+                "memory": 2,
                 "nerve": 2,
-                "swing": 1
+                "ship": 2,
+                "swing": 1,
+                "timings": 2,
+                "wave": 2
             },
             "startpos-copy": 90020182
         },
@@ -1761,23 +1800,25 @@
             "name": "Tengu Wind",
             "difficulty": 1,
             "skillsets": ["wave"],
+            "showcase": "https://www.youtube.com/watch?v=7pIcRQ8BbqA",
             "startpos-copy": 90020891
         },
         "14975695": {
             "name": "Reanimation",
             "difficulty": 1,
             "skillsets": ["nerve-control"],
+            "showcase": "https://www.youtube.com/watch?v=BsObaF4Y_JA",
             "xp": {
                 "chokepoints": 2,
                 "duals": 2,
-                "ship": 2,
                 "fastPaced": 2,
-                "wave": 2,
-                "nerve": 3,
-                "memory": 2,
-                "timings": 1,
                 "cps": 2,
-                "swing": 0
+                "memory": 2,
+                "nerve": 3,
+                "ship": 2,
+                "swing": 0,
+                "timings": 1,
+                "wave": 2
             },
             "startpos-copy": 90020880
         },
@@ -1785,17 +1826,18 @@
             "name": "VeritY",
             "difficulty": 1,
             "skillsets": ["duals"],
+            "showcase": "https://www.youtube.com/watch?v=w9TPpP93P5k",
             "xp": {
-                "cps": 0,
                 "chokepoints": 2,
-                "ship": 2,
                 "duals": 2,
-                "nerve": 2,
-                "wave": 2,
-                "memory": 2,
-                "timings": 1,
                 "fastPaced": 1,
-                "swing": 0
+                "cps": 0,
+                "memory": 2,
+                "nerve": 2,
+                "ship": 2,
+                "swing": 0,
+                "timings": 1,
+                "wave": 2
             },
             "startpos-copy": 90022061
         },
@@ -1803,17 +1845,18 @@
             "name": "Cant Let vulc",
             "difficulty": 1,
             "skillsets": ["overall"],
+            "showcase": "https://www.youtube.com/watch?v=hkV7M_aIcRQ",
             "xp": {
+                "chokepoints": 1,
+                "duals": 1,
+                "fastPaced": 3,
+                "cps": 2,
                 "memory": 1,
                 "nerve": 2,
-                "wave": 2,
-                "duals": 1,
-                "cps": 2,
-                "timings": 2,
                 "ship": 1,
-                "fastPaced": 3,
-                "chokepoints": 1,
-                "swing": 0
+                "swing": 0,
+                "timings": 2,
+                "wave": 2
             },
             "startpos-copy": 114174919
         },
@@ -1821,23 +1864,25 @@
             "name": "Hellcat",
             "difficulty": 1,
             "skillsets": ["timings"],
+            "showcase": "https://www.youtube.com/watch?v=yxARUKS_NTs",
             "startpos-copy": 90020878
         },
         "63454942": {
             "name": "Based",
             "difficulty": 1,
             "skillsets": ["overall"],
+            "showcase": "https://www.youtube.com/watch?v=k3QHavZLE1k",
             "xp": {
-                "wave": 2,
-                "ship": 2,
-                "nerve": 2,
-                "duals": 2,
-                "cps": 2,
-                "fastPaced": 1,
                 "chokepoints": 1,
+                "duals": 2,
+                "fastPaced": 1,
+                "cps": 2,
                 "memory": 2,
+                "nerve": 2,
+                "ship": 2,
+                "swing": 1,
                 "timings": 2,
-                "swing": 1
+                "wave": 2
             },
             "startpos-copy": 90020884
         },
@@ -1845,17 +1890,18 @@
             "name": "Nitrogen",
             "difficulty": 1,
             "skillsets": ["ship"],
+            "showcase": "https://www.youtube.com/watch?v=KPuSMypUuDg",
             "xp": {
-                "ship": 2,
-                "duals": 0,
-                "wave": 2,
-                "fastPaced": 1,
                 "chokepoints": 2,
-                "timings": 2,
-                "memory": 1,
+                "duals": 0,
+                "fastPaced": 1,
                 "cps": 2,
+                "memory": 1,
                 "nerve": 1,
-                "swing": 0
+                "ship": 2,
+                "swing": 0,
+                "timings": 2,
+                "wave": 2
             },
             "startpos-copy": 90022058
         },
@@ -1863,6 +1909,7 @@
             "name": "HeLL",
             "difficulty": 1,
             "skillsets": ["wave", "ship"],
+            "showcase": "https://www.youtube.com/watch?v=pM68CBjFBV4",
             "xp": {
                 "chokepoints": 2,
                 "duals": 0,
@@ -1881,17 +1928,18 @@
             "name": "Chaoz Airflow",
             "difficulty": 1,
             "skillsets": ["overall"],
+            "showcase": "https://www.youtube.com/watch?v=Af2_7jwvLYo",
             "xp": {
-                "memory": 3,
                 "chokepoints": 2,
                 "duals": 2,
-                "cps": 2,
-                "wave": 2,
                 "fastPaced": 2,
-                "timings": 2,
+                "cps": 2,
+                "memory": 3,
                 "nerve": 2,
                 "ship": 2,
-                "swing": 0
+                "swing": 0,
+                "timings": 2,
+                "wave": 2
             },
             "startpos-copy": 90022071
         },
@@ -1899,17 +1947,18 @@
             "name": "Resurrection",
             "difficulty": 1,
             "skillsets": ["ship", "wave"],
+            "showcase": "https://www.youtube.com/watch?v=ryGIXs7xQ1Y",
             "xp": {
-                "nerve": 2,
-                "duals": 0,
-                "ship": 2,
-                "wave": 3,
-                "cps": 2,
-                "fastPaced": 1,
-                "timings": 2,
-                "memory": 2,
                 "chokepoints": 2,
-                "swing": 0
+                "duals": 0,
+                "fastPaced": 1,
+                "cps": 2,
+                "memory": 2,
+                "nerve": 2,
+                "ship": 2,
+                "swing": 0,
+                "timings": 2,
+                "wave": 3
             },
             "startpos-copy": 90022074
         },
@@ -1917,6 +1966,7 @@
             "name": "Toxic Surge",
             "difficulty": 1,
             "skillsets": ["overall"],
+            "showcase": "https://www.youtube.com/watch?v=Ljyl787SfLQ",
             "xp": {
                 "chokepoints": 0,
                 "duals": 0,
@@ -1935,6 +1985,7 @@
             "name": "Mass Surveillance",
             "difficulty": 1,
             "skillsets": ["swing", "timings"],
+            "showcase": "https://www.youtube.com/watch?v=_rapmLKDVVA",
             "xp": {
                 "chokepoints": 1,
                 "duals": 0,
@@ -1953,6 +2004,7 @@
             "name": "Dash v2",
             "difficulty": 1,
             "skillsets": ["swing"],
+            "showcase": "https://www.youtube.com/watch?v=fIAgw6IXYvw",
             "xp": {
                 "chokepoints": 2,
                 "duals": 0,
@@ -1971,6 +2023,7 @@
             "name": "Breakout",
             "difficulty": 1,
             "skillsets": ["swing", "learny"],
+            "showcase": "https://www.youtube.com/watch?v=s7xxhYYn-TQ",
             "xp": {
                 "chokepoints": 2,
                 "duals": 0,
@@ -1989,6 +2042,7 @@
             "name": "ToE 3",
             "difficulty": 1,
             "skillsets": ["swing", "nerve-control"],
+            "showcase": "https://www.youtube.com/watch?v=b8lpUd2U3JQ",
             "xp": {
                 "chokepoints": 1,
                 "duals": 0,
@@ -2025,7 +2079,8 @@
                 "wave": 1,
                 "swing": 0
             },
-            "startpos-copy": 90024320
+            "startpos-copy": 90024320,
+            "showcase": ""
         },
         "4284013": {
             "name": "Nine Circles",
@@ -2043,7 +2098,8 @@
                 "chokepoints": 2,
                 "swing": 0
             },
-            "startpos-copy": 90024328
+            "startpos-copy": 90024328,
+            "showcase": ""
         },
         "7887341": {
             "name": "Grey Trap",
@@ -2067,7 +2123,8 @@
                 "duals": 0,
                 "swing": 0
             },
-            "startpos-copy": 90024326
+            "startpos-copy": 90024326,
+            "showcase": ""
         },
         "62909889": {
             "name": "RGB",
@@ -2085,7 +2142,8 @@
                 "fastPaced": 2,
                 "swing": 0
             },
-            "startpos-copy": 94385063
+            "startpos-copy": 94385063,
+            "showcase": ""
         },
         "59315849": {
             "name": "Double Dash",
@@ -2103,7 +2161,8 @@
                 "fastPaced": 2,
                 "swing": 0
             },
-            "startpos-copy": 90027489
+            "startpos-copy": 90027489,
+            "showcase": ""
         },
         "13643591": {
             "name": "Ultra Drivers",
@@ -2127,7 +2186,8 @@
                 "timings": 2,
                 "wave": 2
             },
-            "startpos-copy": 115244125
+            "startpos-copy": 115244125,
+            "showcase": ""
         },
         "11607707": {
             "name": "Dance Massacre",
@@ -2145,7 +2205,8 @@
                 "cps": 1,
                 "swing": 0
             },
-            "startpos-copy": 90026088
+            "startpos-copy": 90026088,
+            "showcase": ""
         },
         "82015235": {
             "name": "Lightning Speed",
@@ -2169,7 +2230,8 @@
                 "timings": 0,
                 "wave": 3
             },
-            "startpos-copy": 114175597
+            "startpos-copy": 114175597,
+            "showcase": ""
         },
         "64618054": {
             "name": "Sedulous",
@@ -2187,7 +2249,8 @@
                 "memory": 2,
                 "swing": 0
             },
-            "startpos-copy": 90026057
+            "startpos-copy": 90026057,
+            "showcase": ""
         },
         "67461519": {
             "name": "Pain Elemental",
@@ -2205,7 +2268,8 @@
                 "duals": 0,
                 "swing": 0
             },
-            "startpos-copy": 90026090
+            "startpos-copy": 90026090,
+            "showcase": ""
         },
         "1299298": {
             "name": "Deadly ClubStep",
@@ -2229,7 +2293,8 @@
                 "wave": 3,
                 "swing": 0
             },
-            "startpos-copy": 90027479
+            "startpos-copy": 90027479,
+            "showcase": ""
         },
         "71220097": {
             "name": "Mastermind",
@@ -2247,7 +2312,8 @@
                 "wave": 2,
                 "swing": 0
             },
-            "startpos-copy": 90028693
+            "startpos-copy": 90028693,
+            "showcase": ""
         },
         "7892386": {
             "name": "Mechanic Megaforce",
@@ -2265,7 +2331,8 @@
                 "cps": 1,
                 "swing": 0
             },
-            "startpos-copy": 102700723
+            "startpos-copy": 102700723,
+            "showcase": ""
         },
         "62923992": {
             "name": "Sparkling Hope",
@@ -2283,7 +2350,8 @@
                 "timings": 2,
                 "wave": 3
             },
-            "startpos-copy": 90953869
+            "startpos-copy": 90953869,
+            "showcase": ""
         },
         "15855959": {
             "name": "Psychosis",
@@ -2301,7 +2369,8 @@
                 "timings": 2,
                 "wave": 3
             },
-            "startpos-copy": 90122540
+            "startpos-copy": 90122540,
+            "showcase": ""
         },
         "62028241": {
             "name": "Eternelle Vehemence",
@@ -2319,7 +2388,8 @@
                 "timings": 2,
                 "wave": 2
             },
-            "startpos-copy": 90953893
+            "startpos-copy": 90953893,
+            "showcase": ""
         },
         "82210980": {
             "name": "overnight",
@@ -2337,7 +2407,8 @@
                 "memory": 1,
                 "swing": 0
             },
-            "startpos-copy": 90028688
+            "startpos-copy": 90028688,
+            "showcase": ""
         },
         "4957691": {
             "name": "Windy Landscape",
@@ -2355,7 +2426,8 @@
                 "timings": 3,
                 "wave": 1
             },
-            "startpos-copy": 94385456
+            "startpos-copy": 94385456,
+            "showcase": ""
         },
         "110711884": {
             "name": "Terraphobia",
@@ -2373,7 +2445,8 @@
                 "timings": 1,
                 "wave": 3
             },
-            "startpos-copy": 111600701
+            "startpos-copy": 111600701,
+            "showcase": ""
         },
         "36667269": {
             "name": "Diffuse",
@@ -2397,7 +2470,8 @@
                 "chokepoints": 3,
                 "swing": 0
             },
-            "startpos-copy": 102698076
+            "startpos-copy": 102698076,
+            "showcase": ""
         },
         "9653767": {
             "name": "The Four Elements",
@@ -2415,7 +2489,8 @@
                 "timings": 2,
                 "wave": 2
             },
-            "startpos-copy": 116455225
+            "startpos-copy": 116455225,
+            "showcase": ""
         },
         "65496280": {
             "name": "Interstellar Infant",
@@ -2451,7 +2526,8 @@
                 "cps": 1,
                 "memory": 1
             },
-            "startpos-copy": 114176082
+            "startpos-copy": 114176082,
+            "showcase": ""
         },
         "68372319": {
             "name": "CHROMA",
@@ -2469,7 +2545,8 @@
                 "memory": 2,
                 "swing": 0
             },
-            "startpos-copy": 94388047
+            "startpos-copy": 94388047,
+            "showcase": ""
         },
         "68983167": {
             "name": "FFFFFF",
@@ -2487,7 +2564,8 @@
                 "ship": 1,
                 "swing": 0
             },
-            "startpos-copy": 94388048
+            "startpos-copy": 94388048,
+            "showcase": ""
         },
         "56568010": {
             "name": "Magma Bound",
@@ -2505,7 +2583,8 @@
                 "timings": 2,
                 "swing": 0
             },
-            "startpos-copy": 94387137
+            "startpos-copy": 94387137,
+            "showcase": ""
         },
         "110653463": {
             "name": "commatose",
@@ -2523,7 +2602,8 @@
                 "cps": 1,
                 "chokepoints": 2
             },
-            "startpos-copy": 114248388
+            "startpos-copy": 114248388,
+            "showcase": ""
         },
         "89423740": {
             "name": "IMOISTAR",
@@ -2547,7 +2627,8 @@
                 "timings": 1,
                 "wave": 3
             },
-            "startpos-copy": 116454364
+            "startpos-copy": 116454364,
+            "showcase": ""
         },
         "78602801": {
             "name": "Ultrachromatic",
@@ -2565,7 +2646,8 @@
                 "memory": 2,
                 "swing": 0
             },
-            "startpos-copy": 128932497
+            "startpos-copy": 128932497,
+            "showcase": ""
         },
         "63500550": {
             "name": "free level",
@@ -2583,7 +2665,8 @@
                 "cps": 2,
                 "swing": 0
             },
-            "startpos-copy": 94387131
+            "startpos-copy": 94387131,
+            "showcase": ""
         },
         "5155022": {
             "name": "Acropolis",
@@ -2601,7 +2684,8 @@
                 "timings": 3,
                 "swing": 0
             },
-            "startpos-copy": 94387132
+            "startpos-copy": 94387132,
+            "showcase": ""
         },
         "15395840": {
             "name": "Night Terrors",
@@ -2619,7 +2703,8 @@
                 "duals": 1,
                 "swing": 0
             },
-            "startpos-copy": 94388052
+            "startpos-copy": 94388052,
+            "showcase": ""
         },
         "75806677": {
             "name": "Gumshot",
@@ -2637,7 +2722,8 @@
                 "wave": 1,
                 "swing": 0
             },
-            "startpos-copy": 94413390
+            "startpos-copy": 94413390,
+            "showcase": ""
         },
         "45111047": {
             "name": "Blast Insanity",
@@ -2655,7 +2741,8 @@
                 "timings": 2,
                 "wave": 2
             },
-            "startpos-copy": 116454894
+            "startpos-copy": 116454894,
+            "showcase": ""
         },
         "67069282": {
             "name": "Swirling Fire",
@@ -2679,7 +2766,8 @@
                 "timings": 2,
                 "wave": 2
             },
-            "startpos-copy": 102715632
+            "startpos-copy": 102715632,
+            "showcase": ""
         },
         "43008397": {
             "name": "Bit Reaper",
@@ -2697,7 +2785,8 @@
                 "timings": 2,
                 "wave": 2
             },
-            "startpos-copy": 116455170
+            "startpos-copy": 116455170,
+            "showcase": ""
         },
         "17312229": {
             "name": "Sadism",
@@ -2715,7 +2804,8 @@
                 "cps": 1,
                 "swing": 0
             },
-            "startpos-copy": 94403218
+            "startpos-copy": 94403218,
+            "showcase": ""
         },
         "13579851": {
             "name": "QuantumWave",
@@ -2739,7 +2829,8 @@
                 "nerve": 0,
                 "swing": 0
             },
-            "startpos-copy": 94408284
+            "startpos-copy": 94408284,
+            "showcase": ""
         },
         "61137742": {
             "name": "Leyak",
@@ -2757,7 +2848,8 @@
                 "timings": 2,
                 "wave": 1
             },
-            "startpos-copy": 94412280
+            "startpos-copy": 94412280,
+            "showcase": ""
         },
         "2241592": {
             "name": "Necropolis",
@@ -2775,7 +2867,8 @@
                 "timings": 3,
                 "swing": 0
             },
-            "startpos-copy": 94408273
+            "startpos-copy": 94408273,
+            "showcase": ""
         },
         "36834813": {
             "name": "Fiber",
@@ -2793,7 +2886,8 @@
                 "cps": 3,
                 "swing": 1
             },
-            "startpos-copy": 94407780
+            "startpos-copy": 94407780,
+            "showcase": ""
         },
         "68662732": {
             "name": "Achlys",
@@ -2811,7 +2905,8 @@
                 "ship": 3,
                 "swing": 2
             },
-            "startpos-copy": 114248543
+            "startpos-copy": 114248543,
+            "showcase": ""
         },
         "33405303": {
             "name": "The Secret Box",
@@ -2829,7 +2924,8 @@
                 "chokepoints": 2,
                 "swing": 0
             },
-            "startpos-copy": 94407784
+            "startpos-copy": 94407784,
+            "showcase": ""
         },
         "84064573": {
             "name": "Cloud Nine",
@@ -2847,7 +2943,8 @@
                 "timings": 3,
                 "swing": 0
             },
-            "startpos-copy": 114248548
+            "startpos-copy": 114248548,
+            "showcase": ""
         },
         "61529436": {
             "name": "arcane ascent",
@@ -2871,7 +2968,8 @@
                 "timings": 3,
                 "wave": 3
             },
-            "startpos-copy": 94409632
+            "startpos-copy": 94409632,
+            "showcase": ""
         },
         "68688822": {
             "name": "Ulon",
@@ -2889,7 +2987,8 @@
                 "nerve": 2,
                 "swing": 0
             },
-            "startpos-copy": 94409636
+            "startpos-copy": 94409636,
+            "showcase": ""
         },
         "61366260": {
             "name": "Beetle",
@@ -2907,7 +3006,8 @@
                 "chokepoints": 1,
                 "swing": 1
             },
-            "startpos-copy": 94409646
+            "startpos-copy": 94409646,
+            "showcase": ""
         },
         "68718751": {
             "name": "Optic daydream",
@@ -2931,7 +3031,8 @@
                 "timings": 2,
                 "wave": 1
             },
-            "startpos-copy": 119474015
+            "startpos-copy": 119474015,
+            "showcase": ""
         },
         "66133800": {
             "name": "Blaster",
@@ -2955,7 +3056,8 @@
                 "swing": 2,
                 "timings": 1
             },
-            "startpos-copy": 114250013
+            "startpos-copy": 114250013,
+            "showcase": ""
         },
         "55454745": {
             "name": "chancla",
@@ -2973,7 +3075,8 @@
                 "timings": 3,
                 "wave": 1
             },
-            "startpos-copy": 114248578
+            "startpos-copy": 114248578,
+            "showcase": ""
         },
         "65894695": {
             "name": "Elysian Aegis",
@@ -2997,7 +3100,8 @@
                 "nerve": 2,
                 "swing": 0
             },
-            "startpos-copy": 94409649
+            "startpos-copy": 94409649,
+            "showcase": ""
         },
         "79428382": {
             "name": "MOTHMELONS",
@@ -3015,7 +3119,8 @@
                 "chokepoints": 2,
                 "swing": 0
             },
-            "startpos-copy": 94410956
+            "startpos-copy": 94410956,
+            "showcase": ""
         },
         "89865688": {
             "name": "Boom Shakalaka",
@@ -3033,7 +3138,8 @@
                 "timings": 2,
                 "wave": 1
             },
-            "startpos-copy": 128634813
+            "startpos-copy": 128634813,
+            "showcase": ""
         },
         "78397973": {
             "name": "Darkest Highway",
@@ -3051,7 +3157,8 @@
                 "timings": 2,
                 "wave": 3
             },
-            "startpos-copy": 128635004
+            "startpos-copy": 128635004,
+            "showcase": ""
         },
         "63915746": {
             "name": "The End",
@@ -3069,7 +3176,8 @@
                 "timings": 2,
                 "wave": 1
             },
-            "startpos-copy": 94414529
+            "startpos-copy": 94414529,
+            "showcase": ""
         },
         "61079355": {
             "name": "Acu",
@@ -3087,7 +3195,8 @@
                 "timings": 2,
                 "wave": 2
             },
-            "startpos-copy": 94435805
+            "startpos-copy": 94435805,
+            "showcase": ""
         },
         "3979721": {
             "name": "Cataclysm",
@@ -3105,7 +3214,8 @@
                 "chokepoints": 2,
                 "swing": 0
             },
-            "startpos-copy": 94435916
+            "startpos-copy": 94435916,
+            "showcase": ""
         },
         "85933508": {
             "name": "Lost Love",
@@ -3123,7 +3233,8 @@
                 "fastPaced": 1,
                 "swing": 0
             },
-            "startpos-copy": 94435937
+            "startpos-copy": 94435937,
+            "showcase": ""
         },
         "63775846": {
             "name": "Forbidden Isle",
@@ -3147,7 +3258,8 @@
                 "wave": 2,
                 "swing": 1
             },
-            "startpos-copy": 94436931
+            "startpos-copy": 94436931,
+            "showcase": ""
         },
         "52527538": {
             "name": "MELTDOWN",
@@ -3171,7 +3283,8 @@
                 "nerve": 1,
                 "swing": 0
             },
-            "startpos-copy": 121126682
+            "startpos-copy": 121126682,
+            "showcase": ""
         },
         "93549959": {
             "name": "Mystic Bounds",
@@ -3189,7 +3302,8 @@
                 "timings": 2,
                 "wave": 1
             },
-            "startpos-copy": 131196244
+            "startpos-copy": 131196244,
+            "showcase": ""
         },
         "83801688": {
             "name": "Miscellaneous Memory",
@@ -3213,7 +3327,8 @@
                 "duals": 0,
                 "swing": 0
             },
-            "startpos-copy": 126370948
+            "startpos-copy": 126370948,
+            "showcase": ""
         },
         "92299438": {
             "name": "TUAPEKA",
@@ -3231,7 +3346,8 @@
                 "nerve": 1,
                 "swing": 0
             },
-            "startpos-copy": 126779798
+            "startpos-copy": 126779798,
+            "showcase": ""
         },
         "76931927": {
             "name": "I NEVER DREAM",
@@ -3249,7 +3365,8 @@
                 "chokepoints": 1,
                 "swing": 0
             },
-            "startpos-copy": 127988398
+            "startpos-copy": 127988398,
+            "showcase": ""
         },
         "88172786": {
             "name": "Robi",
@@ -3267,7 +3384,8 @@
                 "fastPaced": 0,
                 "swing": 0
             },
-            "startpos-copy": 127988389
+            "startpos-copy": 127988389,
+            "showcase": ""
         },
         "65561437": {
             "name": "Napalm",
@@ -3285,7 +3403,8 @@
                 "fastPaced": 3,
                 "swing": 0
             },
-            "startpos-copy": 94446926
+            "startpos-copy": 94446926,
+            "showcase": ""
         },
         "81944593": {
             "name": "Semicolon 3",
@@ -3303,7 +3422,8 @@
                 "timings": 3,
                 "swing": 0
             },
-            "startpos-copy": 126779791
+            "startpos-copy": 126779791,
+            "showcase": ""
         },
         "88853479": {
             "name": "cerebral hemorrhage",
@@ -3321,7 +3441,8 @@
                 "cps": 1,
                 "swing": 2
             },
-            "startpos-copy": 127988393
+            "startpos-copy": 127988393,
+            "showcase": ""
         },
         "38550757": {
             "name": "Artificial Dream",
@@ -3345,7 +3466,8 @@
                 "timings": 3,
                 "wave": 1
             },
-            "startpos-copy": 113934302
+            "startpos-copy": 113934302,
+            "showcase": ""
         },
         "73005068": {
             "name": "sunburn",
@@ -3363,7 +3485,8 @@
                 "chokepoints": 3,
                 "swing": 0
             },
-            "startpos-copy": 127988383
+            "startpos-copy": 127988383,
+            "showcase": ""
         },
         "65633532": {
             "name": "Daydream",
@@ -3387,7 +3510,8 @@
                 "fastPaced": 1,
                 "swing": 0
             },
-            "startpos-copy": 94448319
+            "startpos-copy": 94448319,
+            "showcase": ""
         },
         "60726930": {
             "name": "HURRICANE",
@@ -3405,7 +3529,8 @@
                 "timings": 2,
                 "wave": 2
             },
-            "startpos-copy": 94448322
+            "startpos-copy": 94448322,
+            "showcase": ""
         },
         "84766628": {
             "name": "Cat Planet",
@@ -3429,7 +3554,8 @@
                 "fastPaced": 3,
                 "swing": 0
             },
-            "startpos-copy": 107029613
+            "startpos-copy": 107029613,
+            "showcase": ""
         },
         "84829178": {
             "name": "Manic Machine",
@@ -3447,7 +3573,8 @@
                 "memory": 3,
                 "swing": 0
             },
-            "startpos-copy": 115309976
+            "startpos-copy": 115309976,
+            "showcase": ""
         },
         "30194711": {
             "name": "Niflheim",
@@ -3465,7 +3592,8 @@
                 "nerve": 2,
                 "swing": 0
             },
-            "startpos-copy": 95857581
+            "startpos-copy": 95857581,
+            "showcase": ""
         },
         "82148336": {
             "name": "BROWNOIX",
@@ -3483,7 +3611,8 @@
                 "memory": 3,
                 "swing": 0
             },
-            "startpos-copy": 96276280
+            "startpos-copy": 96276280,
+            "showcase": ""
         },
         "83357887": {
             "name": "U235",
@@ -3501,7 +3630,8 @@
                 "nerve": 1,
                 "swing": 0
             },
-            "startpos-copy": 95824666
+            "startpos-copy": 95824666,
+            "showcase": ""
         },
         "33748382": {
             "name": "Novalis",
@@ -3519,7 +3649,8 @@
                 "fastPaced": 2,
                 "swing": 1
             },
-            "startpos-copy": 96009939
+            "startpos-copy": 96009939,
+            "showcase": ""
         },
         "57390806": {
             "name": "Digital Disarray",
@@ -3543,7 +3674,8 @@
                 "timings": 2,
                 "wave": 3
             },
-            "startpos-copy": 95855967
+            "startpos-copy": 95855967,
+            "showcase": ""
         },
         "81281891": {
             "name": "Motorbreath",
@@ -3561,7 +3693,8 @@
                 "ship": 2,
                 "swing": 0
             },
-            "startpos-copy": 96276330
+            "startpos-copy": 96276330,
+            "showcase": ""
         },
         "63354496": {
             "name": "Disentombed",
@@ -3585,7 +3718,8 @@
                 "memory": 3,
                 "swing": 0
             },
-            "startpos-copy": 115310556
+            "startpos-copy": 115310556,
+            "showcase": ""
         },
         "59899374": {
             "name": "Prismatic Haze",
@@ -3603,7 +3737,8 @@
                 "ship": 2,
                 "swing": 0
             },
-            "startpos-copy": 95857495
+            "startpos-copy": 95857495,
+            "showcase": ""
         },
         "64148732": {
             "name": "Carcano",
@@ -3621,7 +3756,8 @@
                 "duals": 0,
                 "swing": 0
             },
-            "startpos-copy": 120310981
+            "startpos-copy": 120310981,
+            "showcase": ""
         },
         "70252932": {
             "name": "OOPZ",
@@ -3639,7 +3775,8 @@
                 "wave": 2,
                 "swing": 0
             },
-            "startpos-copy": 96276906
+            "startpos-copy": 96276906,
+            "showcase": ""
         },
         "10565740": {
             "name": "Bloodbath",
@@ -3657,7 +3794,8 @@
                 "duals": 1,
                 "swing": 0
             },
-            "startpos-copy": 95411135
+            "startpos-copy": 95411135,
+            "showcase": ""
         },
         "23262780": {
             "name": "Sakupen Hell",
@@ -3675,7 +3813,8 @@
                 "fastPaced": 2,
                 "swing": 0
             },
-            "startpos-copy": 95411281
+            "startpos-copy": 95411281,
+            "showcase": ""
         },
         "61132346": {
             "name": "Hateful Reflection",
@@ -3699,7 +3838,8 @@
                 "timings": 2,
                 "wave": 2
             },
-            "startpos-copy": 96276268
+            "startpos-copy": 96276268,
+            "showcase": ""
         },
         "83340498": {
             "name": "PROTOFLICKER",
@@ -3717,7 +3857,8 @@
                 "timings": 3,
                 "wave": 3
             },
-            "startpos-copy": 107036207
+            "startpos-copy": 107036207,
+            "showcase": ""
         },
         "59933468": {
             "name": "Fusion Z",
@@ -3735,7 +3876,8 @@
                 "memory": 2,
                 "swing": 1
             },
-            "startpos-copy": 96010004
+            "startpos-copy": 96010004,
+            "showcase": ""
         },
         "35448603": {
             "name": "Blade of Justice",
@@ -3753,7 +3895,8 @@
                 "chokepoints": 2,
                 "swing": 2
             },
-            "startpos-copy": 95855914
+            "startpos-copy": 95855914,
+            "showcase": ""
         },
         "19759411": {
             "name": "Phobos",
@@ -3771,7 +3914,8 @@
                 "nerve": 2,
                 "swing": 0
             },
-            "startpos-copy": 95857494
+            "startpos-copy": 95857494,
+            "showcase": ""
         },
         "60289382": {
             "name": "Falcon16",
@@ -3789,7 +3933,8 @@
                 "timings": 2,
                 "wave": 3
             },
-            "startpos-copy": 95855877
+            "startpos-copy": 95855877,
+            "showcase": ""
         },
         "79665466": {
             "name": "Masochism",
@@ -3807,7 +3952,8 @@
                 "timings": 2,
                 "wave": 3
             },
-            "startpos-copy": 103271148
+            "startpos-copy": 103271148,
+            "showcase": ""
         },
         "91267754": {
             "name": "Coolie Mazie Paloozie",
@@ -3825,7 +3971,8 @@
                 "duals": 0,
                 "swing": 0
             },
-            "startpos-copy": 103328124
+            "startpos-copy": 103328124,
+            "showcase": ""
         },
         "36107975": {
             "name": "Carnage Mode",
@@ -3843,7 +3990,8 @@
                 "cps": 2,
                 "swing": 0
             },
-            "startpos-copy": 96180590
+            "startpos-copy": 96180590,
+            "showcase": ""
         },
         "85317764": {
             "name": "The Cellar Path",
@@ -3861,7 +4009,8 @@
                 "wave": 2,
                 "swing": 3
             },
-            "startpos-copy": 96276908
+            "startpos-copy": 96276908,
+            "showcase": ""
         },
         "97235578": {
             "name": "water demon",
@@ -3879,7 +4028,8 @@
                 "memory": 3,
                 "swing": 0
             },
-            "startpos-copy": 103272663
+            "startpos-copy": 103272663,
+            "showcase": ""
         },
         "41149984": {
             "name": "Ithacropolis",
@@ -3897,7 +4047,8 @@
                 "chokepoints": 3,
                 "swing": 0
             },
-            "startpos-copy": 96182126
+            "startpos-copy": 96182126,
+            "showcase": ""
         },
         "69507105": {
             "name": "RASH",
@@ -3915,7 +4066,8 @@
                 "nerve": 2,
                 "swing": 0
             },
-            "startpos-copy": 96266893
+            "startpos-copy": 96266893,
+            "showcase": ""
         },
         "70484097": {
             "name": "Endless Dream",
@@ -3933,7 +4085,8 @@
                 "nerve": 2,
                 "swing": 0
             },
-            "startpos-copy": 96268054
+            "startpos-copy": 96268054,
+            "showcase": ""
         },
         "58507437": {
             "name": "SPEEDRUN",
@@ -3951,7 +4104,8 @@
                 "chokepoints": 3,
                 "swing": 0
             },
-            "startpos-copy": 96145379
+            "startpos-copy": 96145379,
+            "showcase": ""
         },
         "72873416": {
             "name": "Boogie",
@@ -3969,7 +4123,8 @@
                 "chokepoints": 1,
                 "swing": 0
             },
-            "startpos-copy": 108130436
+            "startpos-copy": 108130436,
+            "showcase": ""
         },
         "26133601": {
             "name": "Athanatos",
@@ -3987,7 +4142,8 @@
                 "memory": 2,
                 "swing": 0
             },
-            "startpos-copy": 96145430
+            "startpos-copy": 96145430,
+            "showcase": ""
         },
         "33387622": {
             "name": "SubSonic",
@@ -4005,7 +4161,8 @@
                 "timings": 2,
                 "swing": 0
             },
-            "startpos-copy": 96266935
+            "startpos-copy": 96266935,
+            "showcase": ""
         },
         "57047374": {
             "name": "MadMansion",
@@ -4023,7 +4180,8 @@
                 "ship": 1,
                 "swing": 1
             },
-            "startpos-copy": 96276317
+            "startpos-copy": 96276317,
+            "showcase": ""
         },
         "81548163": {
             "name": "The Sulphur Sea",
@@ -4041,7 +4199,8 @@
                 "timings": 3,
                 "wave": 1
             },
-            "startpos-copy": 103326972
+            "startpos-copy": 103326972,
+            "showcase": ""
         },
         "78248443": {
             "name": "Worse Trip",
@@ -4059,7 +4218,8 @@
                 "wave": 2,
                 "swing": 2
             },
-            "startpos-copy": 96266897
+            "startpos-copy": 96266897,
+            "showcase": ""
         },
         "58417850": {
             "name": "Dolos",
@@ -4077,7 +4237,8 @@
                 "duals": 3,
                 "swing": 1
             },
-            "startpos-copy": 96268055
+            "startpos-copy": 96268055,
+            "showcase": ""
         },
         "55385816": {
             "name": "Balengu Vortex",
@@ -4095,7 +4256,8 @@
                 "ship": 1,
                 "swing": 0
             },
-            "startpos-copy": 95824767
+            "startpos-copy": 95824767,
+            "showcase": ""
         },
         "78007735": {
             "name": "ruber cash 22",
@@ -4113,7 +4275,8 @@
                 "wave": 2,
                 "swing": 0
             },
-            "startpos-copy": 96269114
+            "startpos-copy": 96269114,
+            "showcase": ""
         },
         "57121503": {
             "name": "Shock Therapy",
@@ -4131,7 +4294,8 @@
                 "timings": 3,
                 "wave": 2
             },
-            "startpos-copy": 96266918
+            "startpos-copy": 96266918,
+            "showcase": ""
         },
         "44773500": {
             "name": "Zeroikabi",
@@ -4149,7 +4313,8 @@
                 "nerve": 1,
                 "swing": 0
             },
-            "startpos-copy": 96186002
+            "startpos-copy": 96186002,
+            "showcase": ""
         },
         "73733373": {
             "name": "DMG CTRL",
@@ -4167,7 +4332,8 @@
                 "timings": 2,
                 "swing": 0
             },
-            "startpos-copy": 96181838
+            "startpos-copy": 96181838,
+            "showcase": ""
         },
         "61531210": {
             "name": "Hyper Paradox",
@@ -4185,7 +4351,8 @@
                 "nerve": 2,
                 "swing": 0
             },
-            "startpos-copy": 116524174
+            "startpos-copy": 116524174,
+            "showcase": ""
         },
         "38235367": {
             "name": "Quantum Processing",
@@ -4203,7 +4370,8 @@
                 "wave": 3,
                 "swing": 0
             },
-            "startpos-copy": 96145402
+            "startpos-copy": 96145402,
+            "showcase": ""
         },
         "60130895": {
             "name": "Berserk",
@@ -4221,7 +4389,8 @@
                 "memory": 1,
                 "swing": 1
             },
-            "startpos-copy": 108183962
+            "startpos-copy": 108183962,
+            "showcase": ""
         },
         "34057654": {
             "name": "Black Blizzard",
@@ -4239,7 +4408,8 @@
                 "ship": 1,
                 "swing": 0
             },
-            "startpos-copy": 108183963
+            "startpos-copy": 108183963,
+            "showcase": ""
         },
         "73645039": {
             "name": "Crystal",
@@ -4257,7 +4427,8 @@
                 "cps": 2,
                 "swing": 0
             },
-            "startpos-copy": 108183967
+            "startpos-copy": 108183967,
+            "showcase": ""
         },
         "85393418": {
             "name": "Edelweiss",
@@ -4275,7 +4446,8 @@
                 "duals": 0,
                 "swing": 0
             },
-            "startpos-copy": 108183970
+            "startpos-copy": 108183970,
+            "showcase": ""
         },
         "95281931": {
             "name": "Neurostasis",
@@ -4293,7 +4465,8 @@
                 "memory": 3,
                 "swing": 0
             },
-            "startpos-copy": 108183971
+            "startpos-copy": 108183971,
+            "showcase": ""
         },
         "27122654": {
             "name": "Artificial Ascent",
@@ -4311,7 +4484,8 @@
                 "duals": 2,
                 "swing": 0
             },
-            "startpos-copy": 108219732
+            "startpos-copy": 108219732,
+            "showcase": ""
         },
         "58252259": {
             "name": "Etherial Artifice",
@@ -4329,7 +4503,8 @@
                 "ship": 2,
                 "swing": 1
             },
-            "startpos-copy": 108219735
+            "startpos-copy": 108219735,
+            "showcase": ""
         },
         "55610687": {
             "name": "Belloq",
@@ -4347,7 +4522,8 @@
                 "timings": 2,
                 "wave": 1
             },
-            "startpos-copy": 117467750
+            "startpos-copy": 117467750,
+            "showcase": ""
         },
         "79242390": {
             "name": "vaenstep",
@@ -4365,7 +4541,8 @@
                 "ship": 2,
                 "swing": 0
             },
-            "startpos-copy": 108219738
+            "startpos-copy": 108219738,
+            "showcase": ""
         },
         "81429222": {
             "name": "Raisins",
@@ -4383,7 +4560,8 @@
                 "wave": 0,
                 "swing": 0
             },
-            "startpos-copy": 96269124
+            "startpos-copy": 96269124,
+            "showcase": ""
         },
         "38754426": {
             "name": "Killbot",
@@ -4401,7 +4579,8 @@
                 "cps": 2,
                 "swing": 0
             },
-            "startpos-copy": 108220720
+            "startpos-copy": 108220720,
+            "showcase": ""
         },
         "79922944": {
             "name": "Dole Damos",
@@ -4419,7 +4598,8 @@
                 "cps": 1,
                 "swing": 0
             },
-            "startpos-copy": 117562819
+            "startpos-copy": 117562819,
+            "showcase": ""
         },
         "89876243": {
             "name": "FIREPOWER",
@@ -4437,7 +4617,8 @@
                 "timings": 2,
                 "swing": 2
             },
-            "startpos-copy": 108220831
+            "startpos-copy": 108220831,
+            "showcase": ""
         },
         "79484035": {
             "name": "The Moon Below",
@@ -4455,7 +4636,8 @@
                 "wave": 0,
                 "swing": 0
             },
-            "startpos-copy": 117713174
+            "startpos-copy": 117713174,
+            "showcase": ""
         },
         "81906166": {
             "name": "Retention Rush",
@@ -4473,7 +4655,8 @@
                 "timings": 3,
                 "wave": 2
             },
-            "startpos-copy": 117565399
+            "startpos-copy": 117565399,
+            "showcase": ""
         },
         "45094581": {
             "name": "Delta Interface",
@@ -4491,7 +4674,8 @@
                 "cps": 1,
                 "swing": 1
             },
-            "startpos-copy": 108220942
+            "startpos-copy": 108220942,
+            "showcase": ""
         },
         "37398911": {
             "name": "Stalemate Redux",
@@ -4509,7 +4693,8 @@
                 "timings": 3,
                 "swing": 0
             },
-            "startpos-copy": 117566221
+            "startpos-copy": 117566221,
+            "showcase": ""
         },
         "37456092": {
             "name": "Digital Descent",
@@ -4527,7 +4712,8 @@
                 "nerve": 3,
                 "swing": 0
             },
-            "startpos-copy": 117714197
+            "startpos-copy": 117714197,
+            "showcase": ""
         },
         "83164497": {
             "name": "Apollo 11",
@@ -4545,7 +4731,8 @@
                 "wave": 0,
                 "swing": 0
             },
-            "startpos-copy": 117715372
+            "startpos-copy": 117715372,
+            "showcase": ""
         },
         "62817170": {
             "name": "Lucid Chaos",
@@ -4563,7 +4750,8 @@
                 "timings": 2,
                 "swing": 0
             },
-            "startpos-copy": 117717755
+            "startpos-copy": 117717755,
+            "showcase": ""
         },
         "50333567": {
             "name": "Catalyze",
@@ -4581,7 +4769,8 @@
                 "timings": 2,
                 "wave": 3
             },
-            "startpos-copy": 117808377
+            "startpos-copy": 117808377,
+            "showcase": ""
         },
         "84960998": {
             "name": "ConFusion",
@@ -4599,7 +4788,8 @@
                 "wave": 1,
                 "swing": 0
             },
-            "startpos-copy": 117809090
+            "startpos-copy": 117809090,
+            "showcase": ""
         },
         "62869408": {
             "name": "Chromatic Haze",
@@ -4617,7 +4807,8 @@
                 "timings": 3,
                 "wave": 2
             },
-            "startpos-copy": 132356407
+            "startpos-copy": 132356407,
+            "showcase": ""
         },
         "65969451": {
             "name": "Timor",
@@ -4635,7 +4826,8 @@
                 "timings": 2,
                 "swing": 0
             },
-            "startpos-copy": 117809416
+            "startpos-copy": 117809416,
+            "showcase": ""
         },
         "55547703": {
             "name": "Sunset Sandstorm",
@@ -4653,7 +4845,8 @@
                 "timings": 3,
                 "wave": 1
             },
-            "startpos-copy": 108036753
+            "startpos-copy": 108036753,
+            "showcase": ""
         },
         "83107375": {
             "name": "Nightshade",
@@ -4671,7 +4864,8 @@
                 "chokepoints": 3,
                 "swing": 0
             },
-            "startpos-copy": 108037086
+            "startpos-copy": 108037086,
+            "showcase": ""
         },
         "31462941": {
             "name": "Erebus",
@@ -4689,7 +4883,8 @@
                 "wave": 2,
                 "swing": 0
             },
-            "startpos-copy": 115534827
+            "startpos-copy": 115534827,
+            "showcase": ""
         },
         "74840882": {
             "name": "Cersia Difficult",
@@ -4707,7 +4902,8 @@
                 "timings": 2,
                 "wave": 0
             },
-            "startpos-copy": 108040519
+            "startpos-copy": 108040519,
+            "showcase": ""
         },
         "28220417": {
             "name": "Yatagarasu",
@@ -4725,7 +4921,8 @@
                 "timings": 2,
                 "swing": 2
             },
-            "startpos-copy": 108040931
+            "startpos-copy": 108040931,
+            "showcase": ""
         },
         "77310650": {
             "name": "GONER",
@@ -4743,7 +4940,8 @@
                 "ship": 1,
                 "swing": 0
             },
-            "startpos-copy": 108041128
+            "startpos-copy": 108041128,
+            "showcase": ""
         },
         "81535535": {
             "name": "Shmarley Ville",
@@ -4761,7 +4959,8 @@
                 "timings": 3,
                 "wave": 2
             },
-            "startpos-copy": 108041607
+            "startpos-copy": 108041607,
+            "showcase": ""
         },
         "26681070": {
             "name": "Sonic Wave",
@@ -4779,7 +4978,8 @@
                 "ship": 1,
                 "swing": 0
             },
-            "startpos-copy": 108041836
+            "startpos-copy": 108041836,
+            "showcase": ""
         },
         "81373023": {
             "name": "Loochiverse",
@@ -4797,7 +4997,8 @@
                 "memory": 2,
                 "swing": 0
             },
-            "startpos-copy": 108088045
+            "startpos-copy": 108088045,
+            "showcase": ""
         },
         "77255632": {
             "name": "Sink",
@@ -4815,7 +5016,8 @@
                 "timings": 2,
                 "swing": 0
             },
-            "startpos-copy": 108088950
+            "startpos-copy": 108088950,
+            "showcase": ""
         },
         "64658786": {
             "name": "Wasureta",
@@ -4833,7 +5035,8 @@
                 "ship": 2,
                 "swing": 0
             },
-            "startpos-copy": 108090108
+            "startpos-copy": 108090108,
+            "showcase": ""
         },
         "66291197": {
             "name": "Cybernetic Crescent",
@@ -4851,7 +5054,8 @@
                 "memory": 2,
                 "swing": 0
             },
-            "startpos-copy": 108090953
+            "startpos-copy": 108090953,
+            "showcase": ""
         },
         "39832454": {
             "name": "Gamma",
@@ -4869,7 +5073,8 @@
                 "timings": 2,
                 "wave": 2
             },
-            "startpos-copy": 108138879
+            "startpos-copy": 108138879,
+            "showcase": ""
         },
         "81372683": {
             "name": "RANDOM ACCESS MEMORY",
@@ -4887,7 +5092,8 @@
                 "timings": 3,
                 "wave": 3
             },
-            "startpos-copy": 108139193
+            "startpos-copy": 108139193,
+            "showcase": ""
         },
         "59539361": {
             "name": "Eternal Moment",
@@ -4905,7 +5111,8 @@
                 "wave": 3,
                 "swing": 0
             },
-            "startpos-copy": 108140113
+            "startpos-copy": 108140113,
+            "showcase": ""
         },
         "78164953": {
             "name": "Shutdown",
@@ -4923,7 +5130,8 @@
                 "timings": 2,
                 "swing": 3
             },
-            "startpos-copy": 108140313
+            "startpos-copy": 108140313,
+            "showcase": ""
         },
         "59209010": {
             "name": "Spectrum Cyclone",
@@ -4941,7 +5149,8 @@
                 "wave": 3,
                 "swing": 0
             },
-            "startpos-copy": 108140552
+            "startpos-copy": 108140552,
+            "showcase": ""
         },
         "88421468": {
             "name": "AKIRA",
@@ -4959,7 +5168,8 @@
                 "fastPaced": 3,
                 "swing": 0
             },
-            "startpos-copy": 108140885
+            "startpos-copy": 108140885,
+            "showcase": ""
         },
         "68908396": {
             "name": "Frozen Cave",
@@ -4977,7 +5187,8 @@
                 "cps": 1,
                 "swing": 0
             },
-            "startpos-copy": 108142903
+            "startpos-copy": 108142903,
+            "showcase": ""
         },
         "38655495": {
             "name": "Plasma Pulse Finale",
@@ -4995,7 +5206,8 @@
                 "wave": 2,
                 "swing": 1
             },
-            "startpos-copy": 108143194
+            "startpos-copy": 108143194,
+            "showcase": ""
         },
         "52919433": {
             "name": "Arctic Lights",
@@ -5013,7 +5225,8 @@
                 "memory": 0,
                 "swing": 0
             },
-            "startpos-copy": 108143322
+            "startpos-copy": 108143322,
+            "showcase": ""
         },
         "56703691": {
             "name": "Ouroboros",
@@ -5031,7 +5244,8 @@
                 "timings": 2,
                 "swing": 0
             },
-            "startpos-copy": 108143972
+            "startpos-copy": 108143972,
+            "showcase": ""
         },
         "46763581": {
             "name": "kowareta",
@@ -5049,7 +5263,8 @@
                 "timings": 3,
                 "wave": 2
             },
-            "startpos-copy": 107372486
+            "startpos-copy": 107372486,
+            "showcase": ""
         },
         "68353244": {
             "name": "Nhelv",
@@ -5067,7 +5282,8 @@
                 "chokepoints": 3,
                 "swing": 0
             },
-            "startpos-copy": 107372916
+            "startpos-copy": 107372916,
+            "showcase": ""
         },
         "86412942": {
             "name": "Knights of Thunder",
@@ -5085,7 +5301,8 @@
                 "wave": 3,
                 "swing": 0
             },
-            "startpos-copy": 107373264
+            "startpos-copy": 107373264,
+            "showcase": ""
         },
         "77681476": {
             "name": "ATOMIC CANNON",
@@ -5103,7 +5320,8 @@
                 "memory": 3,
                 "swing": 0
             },
-            "startpos-copy": 107373479
+            "startpos-copy": 107373479,
+            "showcase": ""
         },
         "86787878": {
             "name": "Sazerix",
@@ -5127,7 +5345,8 @@
                 "chokepoints": 1,
                 "swing": 0
             },
-            "startpos-copy": 142325229
+            "startpos-copy": 142325229,
+            "showcase": ""
         },
         "76865589": {
             "name": "Terminux",
@@ -5145,7 +5364,8 @@
                 "timings": 3,
                 "wave": 3
             },
-            "startpos-copy": 107374043
+            "startpos-copy": 107374043,
+            "showcase": ""
         },
         "90891227": {
             "name": "Coral Cave",
@@ -5163,7 +5383,8 @@
                 "timings": 2,
                 "swing": 0
             },
-            "startpos-copy": 107374697
+            "startpos-copy": 107374697,
+            "showcase": ""
         },
         "42584142": {
             "name": "Bloodlust",
@@ -5181,7 +5402,8 @@
                 "nerve": 3,
                 "swing": 1
             },
-            "startpos-copy": 107374955
+            "startpos-copy": 107374955,
+            "showcase": ""
         },
         "92466083": {
             "name": "Jupiter My Favorite",
@@ -5199,7 +5421,8 @@
                 "memory": 3,
                 "swing": 0
             },
-            "startpos-copy": 107577900
+            "startpos-copy": 107577900,
+            "showcase": ""
         },
         "57828784": {
             "name": "The Rupture",
@@ -5217,7 +5440,8 @@
                 "timings": 2,
                 "wave": 3
             },
-            "startpos-copy": 107375573
+            "startpos-copy": 107375573,
+            "showcase": ""
         },
         "68654380": {
             "name": "Omega Interface",
@@ -5235,7 +5459,8 @@
                 "wave": 3,
                 "swing": 0
             },
-            "startpos-copy": 107375676
+            "startpos-copy": 107375676,
+            "showcase": ""
         },
         "55624478": {
             "name": "Ragnarok",
@@ -5253,7 +5478,8 @@
                 "chokepoints": 2,
                 "swing": 0
             },
-            "startpos-copy": 107375778
+            "startpos-copy": 107375778,
+            "showcase": ""
         },
         "71912451": {
             "name": "RUST",
@@ -5271,7 +5497,8 @@
                 "chokepoints": 3,
                 "swing": 0
             },
-            "startpos-copy": 107376637
+            "startpos-copy": 107376637,
+            "showcase": ""
         },
         "52310333": {
             "name": "Lucid Nightmares",
@@ -5289,7 +5516,8 @@
                 "timings": 3,
                 "swing": 0
             },
-            "startpos-copy": 107376712
+            "startpos-copy": 107376712,
+            "showcase": ""
         },
         "33498127": {
             "name": "SARY NEVER CLEAR",
@@ -5307,7 +5535,8 @@
                 "chokepoints": 3,
                 "swing": 0
             },
-            "startpos-copy": 107376806
+            "startpos-copy": 107376806,
+            "showcase": ""
         },
         "76159410": {
             "name": "Cosmic Cyclone",
@@ -5325,7 +5554,8 @@
                 "timings": 1,
                 "wave": 3
             },
-            "startpos-copy": 107376927
+            "startpos-copy": 107376927,
+            "showcase": ""
         },
         "57600307": {
             "name": "Cognition",
@@ -5343,7 +5573,8 @@
                 "timings": 3,
                 "wave": 1
             },
-            "startpos-copy": 107377004
+            "startpos-copy": 107377004,
+            "showcase": ""
         },
         "94156085": {
             "name": "shimmer",
@@ -5361,7 +5592,8 @@
                 "timings": 3,
                 "wave": 2
             },
-            "startpos-copy": 107377067
+            "startpos-copy": 107377067,
+            "showcase": ""
         },
         "58355141": {
             "name": "Calculator Core",
@@ -5385,7 +5617,8 @@
                 "timings": 3,
                 "wave": 3
             },
-            "startpos-copy": 107377191
+            "startpos-copy": 107377191,
+            "showcase": ""
         },
         "58161496": {
             "name": "Renevant",
@@ -5403,7 +5636,8 @@
                 "timings": 2,
                 "wave": 2
             },
-            "startpos-copy": 107377361
+            "startpos-copy": 107377361,
+            "showcase": ""
         },
         "45866767": {
             "name": "Crimson Planet",
@@ -5421,7 +5655,8 @@
                 "timings": 2,
                 "wave": 3
             },
-            "startpos-copy": 107377465
+            "startpos-copy": 107377465,
+            "showcase": ""
         },
         "75813671": {
             "name": "Lotus Flower",
@@ -5439,7 +5674,8 @@
                 "timings": 3,
                 "wave": 0
             },
-            "startpos-copy": 107377603
+            "startpos-copy": 107377603,
+            "showcase": ""
         },
         "54953085": {
             "name": "Thinking Space",
@@ -5457,7 +5693,8 @@
                 "timings": 2,
                 "wave": 3
             },
-            "startpos-copy": 125692895
+            "startpos-copy": 125692895,
+            "showcase": ""
         },
         "65588448": {
             "name": "Fragile",
@@ -5475,7 +5712,8 @@
                 "timings": 3,
                 "wave": 2
             },
-            "startpos-copy": 142535907
+            "startpos-copy": 142535907,
+            "showcase": ""
         },
         "69333212": {
             "name": "Promethean",
@@ -5493,7 +5731,8 @@
                 "timings": 2,
                 "wave": 1
             },
-            "startpos-copy": 125279745
+            "startpos-copy": 125279745,
+            "showcase": ""
         },
         "88611404": {
             "name": "NEUTRA",
@@ -5511,7 +5750,8 @@
                 "timings": 3,
                 "wave": 2
             },
-            "startpos-copy": 131461621
+            "startpos-copy": 131461621,
+            "showcase": ""
         },
         "58673581": {
             "name": "Kenos",
@@ -5529,7 +5769,8 @@
                 "timings": 1,
                 "wave": 3
             },
-            "startpos-copy": 136905706
+            "startpos-copy": 136905706,
+            "showcase": ""
         },
         "78435955": {
             "name": "Esfera",
@@ -5547,7 +5788,8 @@
                 "timings": 2,
                 "wave": 2
             },
-            "startpos-copy": 131461614
+            "startpos-copy": 131461614,
+            "showcase": ""
         },
         "52374843": {
             "name": "Zodiac",
@@ -5565,7 +5807,8 @@
                 "timings": 2,
                 "wave": 1
             },
-            "startpos-copy": 117429665
+            "startpos-copy": 117429665,
+            "showcase": ""
         },
         "95176417": {
             "name": "NETWORK",
@@ -5583,7 +5826,8 @@
                 "cps": 3,
                 "swing": 1
             },
-            "startpos-copy": 142624693
+            "startpos-copy": 142624693,
+            "showcase": ""
         },
         "93917362": {
             "name": "Delta",
@@ -5601,7 +5845,8 @@
                 "wave": 2,
                 "swing": 0
             },
-            "startpos-copy": 142518835
+            "startpos-copy": 142518835,
+            "showcase": ""
         },
         "75286957": {
             "name": "Shukketsu",
@@ -5619,7 +5864,8 @@
                 "cps": 3,
                 "swing": 0
             },
-            "startpos-copy": 138191109
+            "startpos-copy": 138191109,
+            "showcase": ""
         },
         "76543324": {
             "name": "Verdant Landscape",
@@ -5637,7 +5883,8 @@
                 "timings": 2,
                 "swing": 0
             },
-            "startpos-copy": 134149110
+            "startpos-copy": 134149110,
+            "showcase": ""
         },
         "71434979": {
             "name": "Trueffet",
@@ -5655,7 +5902,8 @@
                 "timings": 2,
                 "wave": 3
             },
-            "startpos-copy": 141800193
+            "startpos-copy": 141800193,
+            "showcase": ""
         },
         "60978746": {
             "name": "The Golden",
@@ -5673,7 +5921,8 @@
                 "timings": 2,
                 "wave": 3
             },
-            "startpos-copy": 138191136
+            "startpos-copy": 138191136,
+            "showcase": ""
         },
         "72744364": {
             "name": "Hard Machine",
@@ -5691,7 +5940,8 @@
                 "timings": 3,
                 "wave": 0
             },
-            "startpos-copy": 125903021
+            "startpos-copy": 125903021,
+            "showcase": ""
         },
         "71025973": {
             "name": "Oblivion",
@@ -5709,7 +5959,8 @@
                 "memory": 1,
                 "swing": 0
             },
-            "startpos-copy": 134149241
+            "startpos-copy": 134149241,
+            "showcase": ""
         },
         "59075347": {
             "name": "Tartarus",
@@ -5727,7 +5978,8 @@
                 "timings": 3,
                 "wave": 2
             },
-            "startpos-copy": 142202937
+            "startpos-copy": 142202937,
+            "showcase": ""
         },
         "93339534": {
             "name": "Damascus",
@@ -5750,7 +6002,8 @@
                 "chokepoints": 2,
                 "swing": 0
             },
-            "startpos-copy": 125363849
+            "startpos-copy": 125363849,
+            "showcase": ""
         },
         "89187968": {
             "name": "Edge of Destiny",
@@ -5768,7 +6021,8 @@
                 "timings": 2,
                 "wave": 2
             },
-            "startpos-copy": 136683604
+            "startpos-copy": 136683604,
+            "showcase": ""
         },
         "81139702": {
             "name": "The Hallucination",
@@ -5786,7 +6040,8 @@
                 "timings": 2,
                 "wave": 3
             },
-            "startpos-copy": 137656921
+            "startpos-copy": 137656921,
+            "showcase": ""
         },
         "86084399": {
             "name": "LIMBO",
@@ -5804,7 +6059,8 @@
                 "timings": 2,
                 "wave": 1
             },
-            "startpos-copy": 136683423
+            "startpos-copy": 136683423,
+            "showcase": ""
         },
         "94359172": {
             "name": "COMBUSTION",
@@ -5822,7 +6078,8 @@
                 "timings": 2,
                 "wave": 3
             },
-            "startpos-copy": 125353145
+            "startpos-copy": 125353145,
+            "showcase": ""
         },
         "90390075": {
             "name": "Solar Flare",
@@ -5840,7 +6097,8 @@
                 "timings": 1,
                 "wave": 3
             },
-            "startpos-copy": 141802715
+            "startpos-copy": 141802715,
+            "showcase": ""
         },
         "89414220": {
             "name": "MINUSdry",
@@ -5858,7 +6116,8 @@
                 "ship": 3,
                 "swing": 2
             },
-            "startpos-copy": 125829415
+            "startpos-copy": 125829415,
+            "showcase": ""
         },
         "95851008": {
             "name": "Eyes in the Water",
@@ -5876,7 +6135,8 @@
                 "timings": 2,
                 "wave": 1
             },
-            "startpos-copy": 141800166
+            "startpos-copy": 141800166,
+            "showcase": ""
         },
         "75206202": {
             "name": "Firework",
@@ -5894,7 +6154,8 @@
                 "nerve": 2,
                 "swing": 0
             },
-            "startpos-copy": 126503906
+            "startpos-copy": 126503906,
+            "showcase": ""
         },
         "93091893": {
             "name": "Deimos",
@@ -5912,7 +6173,8 @@
                 "fastPaced": 3,
                 "swing": 0
             },
-            "startpos-copy": 132675695
+            "startpos-copy": 132675695,
+            "showcase": ""
         },
         "107805281": {
             "name": "Menace",
@@ -5930,7 +6192,8 @@
                 "timings": 3,
                 "wave": 2
             },
-            "startpos-copy": 138191268
+            "startpos-copy": 138191268,
+            "showcase": ""
         },
         "27690100": {
             "name": "Slaughterhouse",
@@ -5948,7 +6211,8 @@
                 "timings": 2,
                 "wave": 3
             },
-            "startpos-copy": 131462666
+            "startpos-copy": 131462666,
+            "showcase": ""
         },
         "86018142": {
             "name": "Kyouki",
@@ -5966,7 +6230,8 @@
                 "ship": 1,
                 "swing": 0
             },
-            "startpos-copy": 138191203
+            "startpos-copy": 138191203,
+            "showcase": ""
         },
         "49896559": {
             "name": "Abyss of Darkness",
@@ -5984,7 +6249,8 @@
                 "duals": 2,
                 "swing": 0
             },
-            "startpos-copy": 134149347
+            "startpos-copy": 134149347,
+            "showcase": ""
         },
         "110815379": {
             "name": "Spectre",
@@ -6002,7 +6268,8 @@
                 "timings": 3,
                 "wave": 2
             },
-            "startpos-copy": 136792254
+            "startpos-copy": 136792254,
+            "showcase": ""
         },
         "4125776": {
             "name": "Silent clubstep",
@@ -6020,7 +6287,8 @@
                 "timings": 3,
                 "swing": 0
             },
-            "startpos-copy": 136791802
+            "startpos-copy": 136791802,
+            "showcase": ""
         },
         "73667628": {
             "name": "Acheron",
@@ -6038,7 +6306,8 @@
                 "nerve": 2,
                 "swing": 0
             },
-            "startpos-copy": 136792099
+            "startpos-copy": 136792099,
+            "showcase": ""
         },
         "112313819": {
             "name": "Anathema",
@@ -6056,7 +6325,8 @@
                 "timings": 3,
                 "wave": 2
             },
-            "startpos-copy": 118872981
+            "startpos-copy": 118872981,
+            "showcase": ""
         },
         "89496627": {
             "name": "Avernus",
@@ -6074,7 +6344,8 @@
                 "timings": 3,
                 "wave": 3
             },
-            "startpos-copy": 118876727
+            "startpos-copy": 118876727,
+            "showcase": ""
         },
         "86407629": {
             "name": "Tidal Wave",
@@ -6092,7 +6363,8 @@
                 "nerve": 3,
                 "swing": 0
             },
-            "startpos-copy": 118874415
+            "startpos-copy": 118874415,
+            "showcase": ""
         },
         "73902225": {
             "name": "Doom Fractal",
@@ -6110,7 +6382,8 @@
                 "timings": 3,
                 "wave": 0
             },
-            "startpos-copy": 130651015
+            "startpos-copy": 130651015,
+            "showcase": ""
         },
         "66424234": {
             "name": "Dystopia",
@@ -6128,7 +6401,8 @@
                 "timings": 2,
                 "wave": 2
             },
-            "startpos-copy": 130661804
+            "startpos-copy": 130661804,
+            "showcase": ""
         },
         "77049802": {
             "name": "The Nautical (Unnerfed)",
@@ -6146,7 +6420,8 @@
                 "timings": 1,
                 "swing": 0
             },
-            "startpos-copy": 130664307
+            "startpos-copy": 130664307,
+            "showcase": ""
         },
         "78614226": {
             "name": "Silent Clubstep II",
@@ -6164,7 +6439,8 @@
                 "duals": 1,
                 "swing": 3
             },
-            "startpos-copy": 130651007
+            "startpos-copy": 130651007,
+            "showcase": ""
         },
         "86880648": {
             "name": "Common S3nse",
@@ -6536,7 +6812,8 @@
                 "timings": 2,
                 "wave": 1
             },
-            "startpos-copy": 94402312
+            "startpos-copy": 94402312,
+            "showcase": ""
         },
         "10288836": {
             "name": "Ultraviolet",
@@ -7003,7 +7280,8 @@
                 "timings": 3,
                 "wave": 1
             },
-            "startpos-copy": 130093814
+            "startpos-copy": 130093814,
+            "showcase": ""
         },
         "67818901": {
             "name": "widder",
@@ -7031,7 +7309,8 @@
                 "timings": 2,
                 "wave": 2
             },
-            "startpos-copy": 130124278
+            "startpos-copy": 130124278,
+            "showcase": ""
         },
         "92751949": {
             "name": "CRUNCHDOWN",
@@ -7137,6 +7416,7 @@
             "name": "ZXCircleS",
             "difficulty": 0,
             "skillsets": ["wave", "sp-emerald1"],
+            "showcase": "https://youtu.be/TCB8Qkb1Hno",
             "xp": {
                 "chokepoints": 2,
                 "duals": 0,
@@ -7846,6 +8126,7 @@
             "name": "Scatterbrains",
             "difficulty": 1,
             "skillsets": ["duals"],
+            "showcase": "https://www.youtube.com/watch?v=_GeRYwuEGMQ",
             "xp": {
                 "chokepoints": 2,
                 "duals": 3,
@@ -8726,7 +9007,8 @@
                 "timings": 2,
                 "wave": 2
             },
-            "startpos-copy": 144777908
+            "startpos-copy": 144777908,
+            "showcase": ""
         },
         "82273446": {
             "name": "Insanity",
@@ -8837,6 +9119,7 @@
             "name": "DEEP BLUE SEA",
             "difficulty": 1,
             "skillsets": ["ship", "wave"],
+            "showcase": "https://www.youtube.com/watch?v=kpXF0q-JIAU",
             "xp": {
                 "chokepoints": 1,
                 "duals": 0,
@@ -8855,6 +9138,7 @@
             "name": "Ebb",
             "difficulty": 1,
             "skillsets": ["duals"],
+            "showcase": "https://www.youtube.com/watch?v=dorCr6UPjCI",
             "xp": {
                 "chokepoints": 1,
                 "duals": 3,
@@ -8885,7 +9169,8 @@
                 "timings": 2,
                 "wave": 2
             },
-            "startpos-copy": 128932643
+            "startpos-copy": 128932643,
+            "showcase": ""
         },
         "90477539": {
             "name": "Saul Goodman",
@@ -8903,12 +9188,14 @@
                 "timings": 1,
                 "wave": 3
             },
-            "startpos-copy": 131622802
+            "startpos-copy": 131622802,
+            "showcase": ""
         },
         "79238456": {
             "name": "BRAINPOWER",
             "difficulty": 1,
             "skillsets": ["memory"],
+            "showcase": "https://www.youtube.com/watch?v=h_X9SiCKJ7w",
             "xp": {
                 "chokepoints": 0,
                 "duals": 2,
@@ -8969,7 +9256,8 @@
                 "timings": 3,
                 "wave": 1
             },
-            "startpos-copy": 131461616
+            "startpos-copy": 131461616,
+            "showcase": ""
         },
         "108141323": {
             "name": "DISSONANCE",
@@ -8987,7 +9275,8 @@
                 "timings": 3,
                 "wave": 2
             },
-            "startpos-copy": 125904031
+            "startpos-copy": 125904031,
+            "showcase": ""
         },
         "96035641": {
             "name": "Scream Machine",
@@ -9005,7 +9294,8 @@
                 "timings": 3,
                 "wave": 2
             },
-            "startpos-copy": 125901977
+            "startpos-copy": 125901977,
+            "showcase": ""
         },
         "88233955": {
             "name": "DIRECTIONS",
@@ -9023,7 +9313,8 @@
                 "timings": 3,
                 "wave": 1
             },
-            "startpos-copy": 125689806
+            "startpos-copy": 125689806,
+            "showcase": ""
         },
         "115151904": {
             "name": "ta1LSD0ll",
@@ -9041,7 +9332,8 @@
                 "timings": 1,
                 "wave": 3
             },
-            "startpos-copy": 125691213
+            "startpos-copy": 125691213,
+            "showcase": ""
         },
         "96471171": {
             "name": "ConClusion",
@@ -9059,7 +9351,8 @@
                 "timings": 2,
                 "wave": 3
             },
-            "startpos-copy": 125692271
+            "startpos-copy": 125692271,
+            "showcase": ""
         },
         "106522770": {
             "name": "Dry Out Copyable 2",
@@ -9077,7 +9370,8 @@
                 "timings": 3,
                 "wave": 1
             },
-            "startpos-copy": 125900928
+            "startpos-copy": 125900928,
+            "showcase": ""
         },
         "95767653": {
             "name": "Frost Spirit",
@@ -9095,7 +9389,8 @@
                 "timings": 3,
                 "wave": 2
             },
-            "startpos-copy": 125829427
+            "startpos-copy": 125829427,
+            "showcase": ""
         },
         "95524621": {
             "name": "Crackhead Circles",
@@ -9113,7 +9408,8 @@
                 "timings": 2,
                 "wave": 3
             },
-            "startpos-copy": 125694272
+            "startpos-copy": 125694272,
+            "showcase": ""
         },
         "69289606": {
             "name": "Widestep",
@@ -9131,7 +9427,8 @@
                 "timings": 2,
                 "wave": 3
             },
-            "startpos-copy": 125902382
+            "startpos-copy": 125902382,
+            "showcase": ""
         },
         "97364686": {
             "name": "Lithium",
@@ -9149,7 +9446,8 @@
                 "timings": 2,
                 "wave": 2
             },
-            "startpos-copy": 131461623
+            "startpos-copy": 131461623,
+            "showcase": ""
         },
         "102243781": {
             "name": "Pootis Engage XTREME",
@@ -9167,7 +9465,8 @@
                 "timings": 2,
                 "wave": 1
             },
-            "startpos-copy": 118726793
+            "startpos-copy": 118726793,
+            "showcase": ""
         },
         "90853661": {
             "name": "Fog",
@@ -9185,7 +9484,8 @@
                 "timings": 2,
                 "wave": 2
             },
-            "startpos-copy": 119674961
+            "startpos-copy": 119674961,
+            "showcase": ""
         },
         "102712028": {
             "name": "BarbarosFinaleFinale",
@@ -9203,7 +9503,8 @@
                 "timings": 3,
                 "wave": 3
             },
-            "startpos-copy": 142621738
+            "startpos-copy": 142621738,
+            "showcase": ""
         },
         "79918576": {
             "name": "Jesse Pinkman",
@@ -9221,7 +9522,8 @@
                 "timings": 2,
                 "wave": 3
             },
-            "startpos-copy": 142621661
+            "startpos-copy": 142621661,
+            "showcase": ""
         },
         "91816388": {
             "name": "TORN",
@@ -9239,7 +9541,8 @@
                 "timings": 3,
                 "wave": 2
             },
-            "startpos-copy": 142201401
+            "startpos-copy": 142201401,
+            "showcase": ""
         },
         "89513590": {
             "name": "Dump",
@@ -9257,7 +9560,8 @@
                 "timings": 3,
                 "wave": 0
             },
-            "startpos-copy": 118725120
+            "startpos-copy": 118725120,
+            "showcase": ""
         },
         "103947139": {
             "name": "LD50",
@@ -9275,7 +9579,8 @@
                 "timings": 3,
                 "wave": 1
             },
-            "startpos-copy": 142201645
+            "startpos-copy": 142201645,
+            "showcase": ""
         },
         "90420966": {
             "name": "Escape Room",
@@ -9293,7 +9598,8 @@
                 "timings": 3,
                 "wave": 2
             },
-            "startpos-copy": 142202111
+            "startpos-copy": 142202111,
+            "showcase": ""
         },
         "93155813": {
             "name": "Rigel",
@@ -9311,7 +9617,8 @@
                 "timings": 2,
                 "wave": 3
             },
-            "startpos-copy": 142621600
+            "startpos-copy": 142621600,
+            "showcase": ""
         },
         "110913375": {
             "name": "Judgement Knights",
@@ -9329,7 +9636,8 @@
                 "timings": 2,
                 "wave": 2
             },
-            "startpos-copy": 130055256
+            "startpos-copy": 130055256,
+            "showcase": ""
         },
         "99495619": {
             "name": "Destruction 19",
@@ -9347,7 +9655,8 @@
                 "timings": 3,
                 "wave": 3
             },
-            "startpos-copy": 138191815
+            "startpos-copy": 138191815,
+            "showcase": ""
         },
         "79771070": {
             "name": "Aerial Gleam",
@@ -9365,7 +9674,8 @@
                 "timings": 1,
                 "wave": 3
             },
-            "startpos-copy": 142535981
+            "startpos-copy": 142535981,
+            "showcase": ""
         },
         "88442157": {
             "name": "Critical Heat",
@@ -9383,7 +9693,8 @@
                 "timings": 3,
                 "wave": 2
             },
-            "startpos-copy": 141800176
+            "startpos-copy": 141800176,
+            "showcase": ""
         },
         "107741051": {
             "name": "Natural Disaster",
@@ -9401,7 +9712,8 @@
                 "timings": 2,
                 "wave": 3
             },
-            "startpos-copy": 142518792
+            "startpos-copy": 142518792,
+            "showcase": ""
         },
         "109947627": {
             "name": "BPATA MPAKA",
@@ -9419,7 +9731,8 @@
                 "timings": 3,
                 "wave": 1
             },
-            "startpos-copy": 142518755
+            "startpos-copy": 142518755,
+            "showcase": ""
         },
         "96083028": {
             "name": "Midnight",
@@ -9437,7 +9750,8 @@
                 "timings": 2,
                 "wave": 2
             },
-            "startpos-copy": 136791580
+            "startpos-copy": 136791580,
+            "showcase": ""
         },
         "113220284": {
             "name": "The Plunge",
@@ -9455,7 +9769,8 @@
                 "timings": 3,
                 "wave": 2
             },
-            "startpos-copy": 136784906
+            "startpos-copy": 136784906,
+            "showcase": ""
         },
         "113256247": {
             "name": "Collapse",
@@ -9473,7 +9788,8 @@
                 "timings": 3,
                 "wave": 2
             },
-            "startpos-copy": 136684015
+            "startpos-copy": 136684015,
+            "showcase": ""
         },
         "95998005": {
             "name": "SARYYX NEVER CLEAR",
@@ -9491,7 +9807,8 @@
                 "timings": 3,
                 "wave": 0
             },
-            "startpos-copy": 136685002
+            "startpos-copy": 136685002,
+            "showcase": ""
         },
         "110500920": {
             "name": "The Yangire",
@@ -9509,7 +9826,8 @@
                 "timings": 2,
                 "wave": 2
             },
-            "startpos-copy": 136684860
+            "startpos-copy": 136684860,
+            "showcase": ""
         },
         "96314787": {
             "name": "Deadlier Clubstep",
@@ -9527,7 +9845,8 @@
                 "timings": 3,
                 "wave": 1
             },
-            "startpos-copy": 137656996
+            "startpos-copy": 137656996,
+            "showcase": ""
         },
         "114283297": {
             "name": "andromeda",
@@ -9545,7 +9864,8 @@
                 "timings": 2,
                 "wave": 3
             },
-            "startpos-copy": 118537854
+            "startpos-copy": 118537854,
+            "showcase": ""
         },
         "116174063": {
             "name": "Every End",
@@ -9563,7 +9883,8 @@
                 "timings": 3,
                 "wave": 0
             },
-            "startpos-copy": 118534969
+            "startpos-copy": 118534969,
+            "showcase": ""
         },
         "102712977": {
             "name": "In Visible",
@@ -9596,7 +9917,8 @@
                 "timings": 3,
                 "wave": 0
             },
-            "startpos-copy": 137313927
+            "startpos-copy": 137313927,
+            "showcase": ""
         },
         "90852190": {
             "name": "weaves of origin",
@@ -9619,12 +9941,14 @@
                 "timings": 2,
                 "wave": 1
             },
-            "startpos-copy": 126204431
+            "startpos-copy": 126204431,
+            "showcase": ""
         },
         "9864147": {
             "name": "Space Circles",
             "difficulty": 0,
             "skillsets": ["wave"],
+            "showcase": "https://youtu.be/E43m7SfkGSE",
             "xp": {
                 "chokepoints": 1,
                 "duals": 0,
@@ -9643,6 +9967,7 @@
             "name": "BITBLEXIT",
             "difficulty": 0,
             "skillsets": ["fast-paced", "high-cps"],
+            "showcase": "https://youtu.be/YITaYba-T1o",
             "xp": {
                 "chokepoints": 1,
                 "duals": 0,
@@ -9661,6 +9986,7 @@
             "name": "Adrenaline Rush",
             "difficulty": 0,
             "skillsets": ["fast-paced", "learny"],
+            "showcase": "https://youtu.be/0blPyxA6DyQ",
             "xp": {
                 "chokepoints": 1,
                 "duals": 0,
@@ -9679,6 +10005,7 @@
             "name": "Game Over",
             "difficulty": 0,
             "skillsets": ["flow"],
+            "showcase": "https://youtu.be/BzzIemsL3OA",
             "xp": {
                 "chokepoints": 1,
                 "duals": 0,
@@ -9709,7 +10036,8 @@
                 "timings": 2,
                 "wave": 3
             },
-            "startpos-copy": 130727562
+            "startpos-copy": 130727562,
+            "showcase": ""
         },
         "92922586": {
             "name": "howconfusingisthelvl",
@@ -9727,7 +10055,8 @@
                 "timings": 3,
                 "wave": 2
             },
-            "startpos-copy": {}
+            "startpos-copy": {},
+            "showcase": ""
         },
         "111680151": {
             "name": "FAIRY KNIFE HELL",
@@ -9745,12 +10074,14 @@
                 "timings": 2,
                 "wave": 2
             },
-            "startpos-copy": 128353970
+            "startpos-copy": 128353970,
+            "showcase": ""
         },
         "118059486": {
             "name": "WORLD RENDER",
             "difficulty": 15,
             "skillsets": ["ship", "nerve-control"],
+            "showcase": "https://www.youtube.com/watch?v=SB0D7Jr-vMU",
             "xp": {
                 "chokepoints": 3,
                 "duals": 1,
@@ -9781,7 +10112,8 @@
                 "timings": 3,
                 "wave": 3
             },
-            "startpos-copy": 128354086
+            "startpos-copy": 128354086,
+            "showcase": ""
         },
         "102135018": {
             "name": "ANGELICIDE",
@@ -9799,7 +10131,8 @@
                 "timings": 2,
                 "wave": 3
             },
-            "startpos-copy": 130664522
+            "startpos-copy": 130664522,
+            "showcase": ""
         },
         "113464561": {
             "name": "Lovers Sadness",
@@ -9847,7 +10180,8 @@
                 "timings": 1,
                 "wave": 1
             },
-            "startpos-copy": 121126190
+            "startpos-copy": 121126190,
+            "showcase": ""
         },
         "66851981": {
             "name": "Redemption",
@@ -9865,7 +10199,8 @@
                 "timings": 2,
                 "wave": 3
             },
-            "startpos-copy": 121126480
+            "startpos-copy": 121126480,
+            "showcase": ""
         },
         "108558924": {
             "name": "Maths",
@@ -9883,7 +10218,8 @@
                 "timings": 3,
                 "wave": 1
             },
-            "startpos-copy": 126204447
+            "startpos-copy": 126204447,
+            "showcase": ""
         },
         "48175126": {
             "name": "Idols",
@@ -9901,7 +10237,8 @@
                 "timings": 1,
                 "wave": 1
             },
-            "startpos-copy": 122890331
+            "startpos-copy": 122890331,
+            "showcase": ""
         },
         "119550490": {
             "name": "Amethyst",
@@ -9919,7 +10256,8 @@
                 "timings": 2,
                 "wave": 3
             },
-            "startpos-copy": 131194880
+            "startpos-copy": 131194880,
+            "showcase": ""
         },
         "88108583": {
             "name": "MINIMUM",
@@ -9967,7 +10305,8 @@
                 "timings": 3,
                 "wave": 2
             },
-            "startpos-copy": 131196595
+            "startpos-copy": 131196595,
+            "showcase": ""
         },
         "75232616": {
             "name": "sarthix",
@@ -9985,7 +10324,8 @@
                 "timings": 3,
                 "wave": 3
             },
-            "startpos-copy": 131196558
+            "startpos-copy": 131196558,
+            "showcase": ""
         },
         "116401475": {
             "name": "Galaxy Gas",
@@ -10003,7 +10343,8 @@
                 "timings": 2,
                 "wave": 3
             },
-            "startpos-copy": 0
+            "startpos-copy": 0,
+            "showcase": ""
         },
         "102807047": {
             "name": "Infinite Inversion",
@@ -10021,7 +10362,8 @@
                 "timings": 1,
                 "wave": 3
             },
-            "startpos-copy": 137621392
+            "startpos-copy": 137621392,
+            "showcase": ""
         },
         "67629705": {
             "name": "Choose a Way",
@@ -10069,7 +10411,8 @@
                 "timings": 3,
                 "wave": 1
             },
-            "startpos-copy": 131195975
+            "startpos-copy": 131195975,
+            "showcase": ""
         },
         "41409797": {
             "name": "Undergound",
@@ -10087,7 +10430,8 @@
                 "timings": 2,
                 "wave": 3
             },
-            "startpos-copy": 128634369
+            "startpos-copy": 128634369,
+            "showcase": ""
         },
         "36329434": {
             "name": "ZAPHKIEL",
@@ -10105,7 +10449,8 @@
                 "timings": 2,
                 "wave": 3
             },
-            "startpos-copy": 125578125
+            "startpos-copy": 125578125,
+            "showcase": ""
         },
         "83697006": {
             "name": "Edge of the World",
@@ -10123,7 +10468,8 @@
                 "timings": 2,
                 "wave": 2
             },
-            "startpos-copy": 137045899
+            "startpos-copy": 137045899,
+            "showcase": ""
         },
         "83914474": {
             "name": "ELLIPSISM",
@@ -10141,7 +10487,8 @@
                 "timings": 3,
                 "wave": 3
             },
-            "startpos-copy": 136972490
+            "startpos-copy": 136972490,
+            "showcase": ""
         },
         "69871779": {
             "name": "Friday Vortex",
@@ -10159,7 +10506,8 @@
                 "timings": 1,
                 "wave": 3
             },
-            "startpos-copy": 117716557
+            "startpos-copy": 117716557,
+            "showcase": ""
         },
         "18674844": {
             "name": "Cyber Chaos",
@@ -10267,7 +10615,8 @@
                 "timings": 2,
                 "wave": 3
             },
-            "startpos-copy": 134149167
+            "startpos-copy": 134149167,
+            "showcase": ""
         },
         "82249742": {
             "name": "Sinister Silence",
@@ -10285,7 +10634,8 @@
                 "timings": 3,
                 "wave": 2
             },
-            "startpos-copy": 142535947
+            "startpos-copy": 142535947,
+            "showcase": ""
         },
         "120255728": {
             "name": "Sevvend Clubstep",
@@ -10303,7 +10653,8 @@
                 "timings": 3,
                 "wave": 2
             },
-            "startpos-copy": 137929449
+            "startpos-copy": 137929449,
+            "showcase": ""
         },
         "114999625": {
             "name": "Operation Evolution",
@@ -10321,7 +10672,8 @@
                 "timings": 2,
                 "wave": 1
             },
-            "startpos-copy": 141800151
+            "startpos-copy": 141800151,
+            "showcase": ""
         },
         "94969889": {
             "name": "Belladonna",
@@ -10339,7 +10691,8 @@
                 "timings": 3,
                 "wave": 1
             },
-            "startpos-copy": 141802571
+            "startpos-copy": 141802571,
+            "showcase": ""
         },
         "91351939": {
             "name": "Tunnel of Despair",
@@ -10357,7 +10710,8 @@
                 "timings": 3,
                 "wave": 3
             },
-            "startpos-copy": 127738871
+            "startpos-copy": 127738871,
+            "showcase": ""
         },
         "119544028": {
             "name": "Thinking Space II",
@@ -10375,7 +10729,8 @@
                 "timings": 2,
                 "wave": 3
             },
-            "startpos-copy": 131195146
+            "startpos-copy": 131195146,
+            "showcase": ""
         },
         "126242564": {
             "name": "Flamewall",
@@ -10393,7 +10748,8 @@
                 "timings": 2,
                 "wave": 2
             },
-            "startpos-copy": 131195053
+            "startpos-copy": 131195053,
+            "showcase": ""
         },
         "72496590": {
             "name": "egg",
@@ -10441,7 +10797,8 @@
                 "timings": 3,
                 "wave": 2
             },
-            "startpos-copy": 138834135
+            "startpos-copy": 138834135,
+            "showcase": ""
         },
         "85972099": {
             "name": "Shotgun",
@@ -10459,7 +10816,8 @@
                 "timings": 2,
                 "wave": 2
             },
-            "startpos-copy": 138834078
+            "startpos-copy": 138834078,
+            "showcase": ""
         },
         "112921547": {
             "name": "Venom Valley",
@@ -10477,7 +10835,8 @@
                 "timings": 3,
                 "wave": 0
             },
-            "startpos-copy": 0
+            "startpos-copy": 0,
+            "showcase": ""
         },
         "108963146": {
             "name": "OUTPUT SPRING",
@@ -10495,7 +10854,8 @@
                 "timings": 2,
                 "wave": 1
             },
-            "startpos-copy": 137621095
+            "startpos-copy": 137621095,
+            "showcase": ""
         },
         "77008332": {
             "name": "gravity",
@@ -10513,7 +10873,8 @@
                 "timings": 1,
                 "wave": 3
             },
-            "startpos-copy": 137621085
+            "startpos-copy": 137621085,
+            "showcase": ""
         },
         "88913586": {
             "name": "Xronier",
@@ -10531,7 +10892,8 @@
                 "timings": 3,
                 "wave": 3
             },
-            "startpos-copy": 131763127
+            "startpos-copy": 131763127,
+            "showcase": ""
         },
         "80178903": {
             "name": "Call Me Maybe",
@@ -10549,7 +10911,8 @@
                 "timings": 3,
                 "wave": 1
             },
-            "startpos-copy": 0
+            "startpos-copy": 0,
+            "showcase": ""
         },
         "60564010": {
             "name": "Aronia",
@@ -10627,6 +10990,7 @@
             "name": "ALLOY",
             "difficulty": 0,
             "skillsets": ["swing", "wave"],
+            "showcase": "https://youtu.be/XGl9VZoMx_c",
             "xp": {
                 "chokepoints": 2,
                 "duals": 0,
@@ -10663,7 +11027,8 @@
                 "timings": 2,
                 "wave": 3
             },
-            "startpos-copy": 130070546
+            "startpos-copy": 130070546,
+            "showcase": ""
         },
         "124585003": {
             "name": "Flow",
@@ -10681,7 +11046,8 @@
                 "timings": 2,
                 "wave": 2
             },
-            "startpos-copy": 130093482
+            "startpos-copy": 130093482,
+            "showcase": ""
         },
         "52663172": {
             "name": "Crisis Complex",
@@ -10810,6 +11176,7 @@
             "name": "CHALK",
             "difficulty": 0,
             "skillsets": ["timings"],
+            "showcase": "https://youtu.be/kEeToKf8wZ0",
             "xp": {
                 "chokepoints": 1,
                 "duals": 0,
@@ -10828,6 +11195,7 @@
             "name": "Demon in the house",
             "difficulty": 0,
             "skillsets": ["duals"],
+            "showcase": "https://youtu.be/ieie06iXgS8",
             "xp": {
                 "chokepoints": 2,
                 "duals": 3,
@@ -10846,6 +11214,7 @@
             "name": "MUNDUS SANGUINANS",
             "difficulty": 0,
             "skillsets": ["ship"],
+            "showcase": "https://youtu.be/rTU05DVt2F8",
             "xp": {
                 "chokepoints": 2,
                 "duals": 0,
@@ -10864,6 +11233,7 @@
             "name": "HEAT",
             "difficulty": 0,
             "skillsets": ["fast-paced", "high-cps"],
+            "showcase": "https://youtu.be/tI3xWmlh1XQ",
             "xp": {
                 "chokepoints": 1,
                 "duals": 0,
@@ -10894,7 +11264,8 @@
                 "timings": 1,
                 "wave": 3
             },
-            "startpos-copy": 136901411
+            "startpos-copy": 136901411,
+            "showcase": ""
         },
         "110816181": {
             "name": "BOOBAWAMBA",
@@ -10912,7 +11283,8 @@
                 "timings": 3,
                 "wave": 1
             },
-            "startpos-copy": 136793206
+            "startpos-copy": 136793206,
+            "showcase": ""
         },
         "110535166": {
             "name": "Electric Algal Bloom",
@@ -10960,7 +11332,8 @@
                 "timings": 3,
                 "wave": 0
             },
-            "startpos-copy": 137313924
+            "startpos-copy": 137313924,
+            "showcase": ""
         },
         "124166764": {
             "name": "Stellar Sands",
@@ -10978,7 +11351,8 @@
                 "timings": 2,
                 "wave": 0
             },
-            "startpos-copy": 136885265
+            "startpos-copy": 136885265,
+            "showcase": ""
         },
         "45176872": {
             "name": "Rothman Adventures",
@@ -10996,7 +11370,8 @@
                 "timings": 2,
                 "wave": 1
             },
-            "startpos-copy": 137313911
+            "startpos-copy": 137313911,
+            "showcase": ""
         },
         "79747970": {
             "name": "theyaremanycolors",
@@ -11014,7 +11389,8 @@
                 "timings": 1,
                 "wave": 2
             },
-            "startpos-copy": 137313934
+            "startpos-copy": 137313934,
+            "showcase": ""
         },
         "18156693": {
             "name": "Chrono Sanctuary",
@@ -11032,7 +11408,8 @@
                 "timings": 2,
                 "wave": 2
             },
-            "startpos-copy": 137313939
+            "startpos-copy": 137313939,
+            "showcase": ""
         },
         "86522027": {
             "name": "Kororinpa",
@@ -11086,7 +11463,8 @@
                 "timings": 2,
                 "wave": 3
             },
-            "startpos-copy": 137929762
+            "startpos-copy": 137929762,
+            "showcase": ""
         },
         "74838946": {
             "name": "Distorzona",
@@ -11104,7 +11482,8 @@
                 "timings": 3,
                 "wave": 1
             },
-            "startpos-copy": 137930521
+            "startpos-copy": 137930521,
+            "showcase": ""
         },
         "106171395": {
             "name": "Mitosis",
@@ -11122,7 +11501,8 @@
                 "timings": 2,
                 "wave": 1
             },
-            "startpos-copy": 139148294
+            "startpos-copy": 139148294,
+            "showcase": ""
         },
         "123058036": {
             "name": "Infernum",
@@ -11140,7 +11520,8 @@
                 "timings": 2,
                 "wave": 3
             },
-            "startpos-copy": 137935042
+            "startpos-copy": 137935042,
+            "showcase": ""
         },
         "58174545": {
             "name": "Dispersion",
@@ -11158,7 +11539,8 @@
                 "timings": 3,
                 "wave": 2
             },
-            "startpos-copy": 139147770
+            "startpos-copy": 139147770,
+            "showcase": ""
         },
         "113018329": {
             "name": "Peaks and Shrieks",
@@ -11176,7 +11558,8 @@
                 "timings": 3,
                 "wave": 0
             },
-            "startpos-copy": 139147772
+            "startpos-copy": 139147772,
+            "showcase": ""
         },
         "106496293": {
             "name": "In Perceptible",
@@ -11266,7 +11649,8 @@
                 "timings": 2,
                 "wave": 2
             },
-            "startpos-copy": 142203526
+            "startpos-copy": 142203526,
+            "showcase": ""
         },
         "111205474": {
             "name": "Thermal Madness",
@@ -11284,7 +11668,8 @@
                 "timings": 1,
                 "wave": 2
             },
-            "startpos-copy": 142254534
+            "startpos-copy": 142254534,
+            "showcase": ""
         },
         "63644607": {
             "name": "Bit Byte",
@@ -11302,7 +11687,8 @@
                 "timings": 2,
                 "wave": 1
             },
-            "startpos-copy": 142622802
+            "startpos-copy": 142622802,
+            "showcase": ""
         },
         "85148065": {
             "name": "Haunted ClubStep",
@@ -11320,7 +11706,8 @@
                 "timings": 3,
                 "wave": 0
             },
-            "startpos-copy": 142623984
+            "startpos-copy": 142623984,
+            "showcase": ""
         },
         "86565813": {
             "name": "Fishbass",
@@ -11338,7 +11725,8 @@
                 "timings": 2,
                 "wave": 3
             },
-            "startpos-copy": 142459468
+            "startpos-copy": 142459468,
+            "showcase": ""
         },
         "123782774": {
             "name": "O",
@@ -11392,7 +11780,8 @@
                 "timings": 2,
                 "wave": 1
             },
-            "startpos-copy": 144777761
+            "startpos-copy": 144777761,
+            "showcase": ""
         },
         "76532289": {
             "name": "SUBJ3CT3STR00M",
@@ -11410,7 +11799,8 @@
                 "timings": 2,
                 "wave": 1
             },
-            "startpos-copy": 144777900
+            "startpos-copy": 144777900,
+            "showcase": ""
         },
         "74263444": {
             "name": "Bluetail Falls",
@@ -11428,7 +11818,8 @@
                 "timings": 2,
                 "wave": 3
             },
-            "startpos-copy": 144777847
+            "startpos-copy": 144777847,
+            "showcase": ""
         },
         "90953648": {
             "name": "dismay",
@@ -11446,7 +11837,8 @@
                 "timings": 2,
                 "wave": 2
             },
-            "startpos-copy": 144777925
+            "startpos-copy": 144777925,
+            "showcase": ""
         },
         "114993707": {
             "name": "Mud Bulwark",
@@ -11464,7 +11856,8 @@
                 "timings": 3,
                 "wave": 2
             },
-            "startpos-copy": 146478784
+            "startpos-copy": 146478784,
+            "showcase": ""
         },
         "116676703": {
             "name": "would you rather",
@@ -11542,6 +11935,7 @@
             "name": "Sunfall",
             "difficulty": 1,
             "skillsets": ["timings"],
+            "showcase": "https://www.youtube.com/watch?v=YinelHinHCs",
             "xp": {
                 "chokepoints": 2,
                 "duals": 0,
@@ -11560,6 +11954,7 @@
             "name": "windglass",
             "difficulty": 1,
             "skillsets": ["nerve-control"],
+            "showcase": "https://www.youtube.com/watch?v=S2YtuhE9KsQ",
             "xp": {
                 "chokepoints": 1,
                 "duals": 1,
@@ -11578,6 +11973,7 @@
             "name": "SYSTEM32",
             "difficulty": 1,
             "skillsets": ["timings", "fast-paced"],
+            "showcase": "https://www.youtube.com/watch?v=NMaVcalUcXs",
             "xp": {
                 "chokepoints": 1,
                 "duals": 0,
@@ -11596,6 +11992,7 @@
             "name": "Neuf Cercles",
             "difficulty": 1,
             "skillsets": ["wave", "fast-paced"],
+            "showcase": "https://www.youtube.com/watch?v=axlGt4c3O0A",
             "xp": {
                 "chokepoints": 1,
                 "duals": 0,
@@ -11645,6 +12042,48 @@
             "difficulty": 1,
             "skillsets": ["timings"],
             "startpos-copy": 149968439
+        },
+        "96705689": {
+            "name": "Virtual Reality",
+            "difficulty": 0,
+            "skillsets": ["fast-paced"],
+            "showcase": "",
+            "startpos-copy": 0
+        },
+        "110610038": {
+            "name": "NEXT CAB SOON",
+            "difficulty": 0,
+            "skillsets": ["overall"],
+            "showcase": "",
+            "startpos-copy": 0
+        },
+        "63744781": {
+            "name": "City Rush",
+            "difficulty": 1,
+            "skillsets": ["nerve-control"],
+            "showcase": "",
+            "startpos-copy": 0
+        },
+        "17169423": {
+            "name": "GrindZone",
+            "difficulty": 2,
+            "skillsets": ["overall"],
+            "showcase": "",
+            "startpos-copy": 0
+        },
+        "130845188": {
+            "name": "ARE WE STILL FRIENDS",
+            "difficulty": 4,
+            "skillsets": ["timings", "ship"],
+            "showcase": "",
+            "startpos-copy": 0
+        },
+        "94353238": {
+            "name": "headlock",
+            "difficulty": 5,
+            "skillsets": ["2p"],
+            "showcase": "",
+            "startpos-copy": 0
         }
     },
     "skillset-data": {
