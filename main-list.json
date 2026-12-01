@@ -659,12 +659,58 @@
         }
     }],
     "monthly": [{
+        "name": "The Recap Pack",
+        "description": "12 packs deep into 2026, heres some new levels from our favourites! (GDDP Monthly Pack for December 2026)",
+        "sprite": "DP_December",
+        "month": 12,
+        "year": 2026,
+        "levelIDs": [96042826, 146171740, 65982096, 110233248, 113877888, 119744734],
+        "textEffects": {
+            "textColor": {
+                "r": 255,
+                "g": 0,
+                "b": 20
+            },
+            "gradientColor": {
+                "r": 255,
+                "g": 0,
+                "b": 0
+            },
+            "crystalColor": {
+                "r": 237,
+                "g": 155,
+                "b": 255
+            },
+            "crystal": true,
+            "gradientType": "horizontal"
+        }
+    }, {
         "name": "The City Pack",
         "description": "Enter The City. (GDDP Monthly Pack for November 2026)",
         "sprite": "DP_November",
         "month": 11,
         "year": 2026,
-        "levelIDs": [96705689, 110610038, 63744781, 17169423, 130845188, 94353238]
+        "levelIDs": [96705689, 110610038, 63744781, 17169423, 130845188, 94353238],
+        "textEffects": {
+            "textColor": {
+                "r": 4,
+                "g": 38,
+                "b": 44
+            },
+            "gradientColor": {
+                "r": 0,
+                "g": 116,
+                "b": 143
+            },
+            "starsColor": {
+                "r": 255,
+                "g": 203,
+                "b": 0
+            },
+            "gradient": true,
+            "stars": true,
+            "bevel": true
+        }
     }, {
         "name": "The Disturbing Pack",
         "description": "EPILEPSY AND TYRPOPHPOBIA WARNING. (GDDP Monthly Pack for October 2026)",
@@ -1144,7 +1190,7 @@
         "year": 2022,
         "levelIDs": [69601365, 8469744, 5875660, 29917082, 10505306, 61997741]
     }],
-    "database-version": 273,
+    "database-version": 276,
     "level-data": {
         "65765662": {
             "name": "iS",
@@ -8269,7 +8315,9 @@
         "65982096": {
             "name": "Snowblind",
             "difficulty": 1,
-            "skillsets": []
+            "skillsets": ["flow"],
+            "showcase": "",
+            "startpos-copy": 0
         },
         "8887523": {
             "name": "Snow v2",
@@ -12082,6 +12130,41 @@
             "name": "headlock",
             "difficulty": 5,
             "skillsets": ["2p"],
+            "showcase": "",
+            "startpos-copy": 0
+        },
+        "119744734": {
+            "name": "THE GLITCHTON",
+            "difficulty": 5,
+            "skillsets": ["2p", "fast-paced"],
+            "showcase": "",
+            "startpos-copy": 0
+        },
+        "113877888": {
+            "name": "Sky",
+            "difficulty": 3,
+            "skillsets": ["learny"],
+            "showcase": "",
+            "startpos-copy": 0
+        },
+        "110233248": {
+            "name": "Between Stations",
+            "difficulty": 2,
+            "skillsets": ["timings", "memory"],
+            "showcase": "",
+            "startpos-copy": 0
+        },
+        "146171740": {
+            "name": "Princess Demon",
+            "difficulty": 0,
+            "skillsets": ["nerve-control"],
+            "showcase": "",
+            "startpos-copy": 0
+        },
+        "96042826": {
+            "name": "Stardive",
+            "difficulty": 0,
+            "skillsets": ["ship", "learny"],
             "showcase": "",
             "startpos-copy": 0
         }
