@@ -1190,7 +1190,7 @@
         "year": 2022,
         "levelIDs": [69601365, 8469744, 5875660, 29917082, 10505306, 61997741]
     }],
-    "database-version": 276,
+    "database-version": 277,
     "level-data": {
         "65765662": {
             "name": "iS",
@@ -9406,9 +9406,10 @@
             "name": "Dry Out Copyable 2",
             "difficulty": 11,
             "skillsets": ["nerve-control", "timings"],
+            "showcase": "",
             "xp": {
                 "chokepoints": 2,
-                "duals": 2,
+                "duals": 1,
                 "fastPaced": 2,
                 "cps": 2,
                 "memory": 1,
@@ -9418,8 +9419,7 @@
                 "timings": 3,
                 "wave": 1
             },
-            "startpos-copy": 125900928,
-            "showcase": ""
+            "startpos-copy": 125900928
         },
         "95767653": {
             "name": "Frost Spirit",
