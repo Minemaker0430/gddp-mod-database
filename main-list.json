@@ -1190,7 +1190,7 @@
         "year": 2022,
         "levelIDs": [69601365, 8469744, 5875660, 29917082, 10505306, 61997741]
     }],
-    "database-version": 277,
+    "database-version": 278,
     "level-data": {
         "65765662": {
             "name": "iS",
@@ -2113,39 +2113,39 @@
             "name": "in rainbows",
             "difficulty": 2,
             "skillsets": ["fast-paced", "high-cps"],
+            "showcase": "https://www.youtube.com/watch?v=gz0dOKCtdYo",
             "xp": {
-                "memory": 2,
-                "fastPaced": 2,
-                "timings": 1,
-                "ship": 1,
                 "chokepoints": 2,
-                "nerve": 1,
                 "duals": 0,
+                "fastPaced": 2,
                 "cps": 2,
-                "wave": 1,
-                "swing": 0
+                "memory": 2,
+                "nerve": 1,
+                "ship": 1,
+                "swing": 0,
+                "timings": 1,
+                "wave": 1
             },
-            "startpos-copy": 90024320,
-            "showcase": ""
+            "startpos-copy": 90024320
         },
         "4284013": {
             "name": "Nine Circles",
             "difficulty": 2,
             "skillsets": ["wave"],
+            "showcase": "https://www.youtube.com/watch?v=7zgyAO4dC4s",
             "xp": {
-                "memory": 1,
-                "ship": 2,
-                "wave": 3,
-                "fastPaced": 2,
-                "timings": 1,
-                "cps": 2,
-                "duals": 0,
-                "nerve": 2,
                 "chokepoints": 2,
-                "swing": 0
+                "duals": 0,
+                "fastPaced": 2,
+                "cps": 2,
+                "memory": 1,
+                "nerve": 2,
+                "ship": 2,
+                "swing": 0,
+                "timings": 1,
+                "wave": 3
             },
-            "startpos-copy": 90024328,
-            "showcase": ""
+            "startpos-copy": 90024328
         },
         "7887341": {
             "name": "Grey Trap",
@@ -2157,58 +2157,58 @@
             "name": "ThermoDynamix",
             "difficulty": 2,
             "skillsets": ["ship"],
+            "showcase": "https://www.youtube.com/watch?v=HFU9szIzObM",
             "xp": {
-                "fastPaced": 2,
-                "memory": 1,
-                "cps": 1,
-                "wave": 0,
-                "nerve": 2,
                 "chokepoints": 2,
-                "timings": 2,
-                "ship": 3,
                 "duals": 0,
-                "swing": 0
+                "fastPaced": 2,
+                "cps": 1,
+                "memory": 1,
+                "nerve": 2,
+                "ship": 3,
+                "swing": 0,
+                "timings": 2,
+                "wave": 0
             },
-            "startpos-copy": 90024326,
-            "showcase": ""
+            "startpos-copy": 90024326
         },
         "62909889": {
             "name": "RGB",
             "difficulty": 2,
             "skillsets": ["nerve-control", "wave"],
+            "showcase": "https://www.youtube.com/watch?v=VrcbroauAkI",
             "xp": {
-                "memory": 1,
-                "duals": 0,
-                "timings": 2,
                 "chokepoints": 2,
-                "cps": 2,
-                "ship": 2,
-                "nerve": 3,
-                "wave": 2,
+                "duals": 0,
                 "fastPaced": 2,
-                "swing": 0
+                "cps": 2,
+                "memory": 1,
+                "nerve": 3,
+                "ship": 2,
+                "swing": 0,
+                "timings": 2,
+                "wave": 2
             },
-            "startpos-copy": 94385063,
-            "showcase": ""
+            "startpos-copy": 94385063
         },
         "59315849": {
             "name": "Double Dash",
             "difficulty": 2,
             "skillsets": ["duals"],
+            "showcase": "https://www.youtube.com/watch?v=H7fVM7rWd5U",
             "xp": {
-                "wave": 2,
-                "nerve": 2,
-                "ship": 1,
-                "cps": 2,
-                "timings": 2,
                 "chokepoints": 2,
-                "memory": 1,
                 "duals": 3,
                 "fastPaced": 2,
-                "swing": 0
+                "cps": 2,
+                "memory": 1,
+                "nerve": 2,
+                "ship": 1,
+                "swing": 0,
+                "timings": 2,
+                "wave": 2
             },
-            "startpos-copy": 90027489,
-            "showcase": ""
+            "startpos-copy": 90027489
         },
         "13643591": {
             "name": "Ultra Drivers",
@@ -2220,6 +2220,7 @@
             "name": "Charcoal",
             "difficulty": 2,
             "skillsets": ["overall"],
+            "showcase": "https://www.youtube.com/watch?v=4vtBzoRYKsk",
             "xp": {
                 "chokepoints": 1,
                 "duals": 0,
@@ -2232,27 +2233,26 @@
                 "timings": 2,
                 "wave": 2
             },
-            "startpos-copy": 115244125,
-            "showcase": ""
+            "startpos-copy": 115244125
         },
         "11607707": {
             "name": "Dance Massacre",
             "difficulty": 2,
             "skillsets": ["ufo", "robot"],
+            "showcase": "https://www.youtube.com/watch?v=NqoXj6CuOao",
             "xp": {
-                "nerve": 2,
-                "duals": 0,
-                "memory": 0,
-                "timings": 2,
-                "wave": 2,
-                "fastPaced": 2,
-                "ship": 2,
                 "chokepoints": 1,
+                "duals": 0,
+                "fastPaced": 2,
                 "cps": 1,
-                "swing": 0
+                "memory": 0,
+                "nerve": 2,
+                "ship": 2,
+                "swing": 0,
+                "timings": 2,
+                "wave": 2
             },
-            "startpos-copy": 90026088,
-            "showcase": ""
+            "startpos-copy": 90026088
         },
         "82015235": {
             "name": "Lightning Speed",
@@ -2264,6 +2264,7 @@
             "name": "Mehdi",
             "difficulty": 2,
             "skillsets": ["wave"],
+            "showcase": "https://www.youtube.com/watch?v=P0H8oT-bvmQ",
             "xp": {
                 "chokepoints": 2,
                 "duals": 1,
@@ -2276,46 +2277,45 @@
                 "timings": 0,
                 "wave": 3
             },
-            "startpos-copy": 114175597,
-            "showcase": ""
+            "startpos-copy": 114175597
         },
         "64618054": {
             "name": "Sedulous",
             "difficulty": 2,
             "skillsets": ["learny", "fast-paced"],
+            "showcase": "https://www.youtube.com/watch?v=0T739569FSg",
             "xp": {
-                "ship": 1,
-                "fastPaced": 2,
-                "cps": 2,
-                "nerve": 1,
-                "wave": 1,
                 "chokepoints": 2,
                 "duals": 0,
-                "timings": 2,
+                "fastPaced": 2,
+                "cps": 2,
                 "memory": 2,
-                "swing": 0
+                "nerve": 1,
+                "ship": 1,
+                "swing": 0,
+                "timings": 2,
+                "wave": 1
             },
-            "startpos-copy": 90026057,
-            "showcase": ""
+            "startpos-copy": 90026057
         },
         "67461519": {
             "name": "Pain Elemental",
             "difficulty": 2,
             "skillsets": ["ship"],
+            "showcase": "https://www.youtube.com/watch?v=g6QcJM9CquA",
             "xp": {
-                "ship": 3,
                 "chokepoints": 1,
-                "fastPaced": 0,
-                "wave": 2,
-                "nerve": 2,
-                "memory": 1,
-                "timings": 2,
-                "cps": 1,
                 "duals": 0,
-                "swing": 0
+                "fastPaced": 0,
+                "cps": 1,
+                "memory": 1,
+                "nerve": 2,
+                "ship": 3,
+                "swing": 0,
+                "timings": 2,
+                "wave": 2
             },
-            "startpos-copy": 90026090,
-            "showcase": ""
+            "startpos-copy": 90026090
         },
         "1299298": {
             "name": "Deadly ClubStep",
@@ -2327,63 +2327,64 @@
             "name": "At The Top",
             "difficulty": 2,
             "skillsets": ["timings", "wave"],
+            "showcase": "https://www.youtube.com/watch?v=7L-sRiTF7N0",
             "xp": {
                 "chokepoints": 2,
-                "memory": 1,
                 "duals": 0,
                 "fastPaced": 2,
                 "cps": 3,
+                "memory": 1,
                 "nerve": 3,
                 "ship": 1,
+                "swing": 0,
                 "timings": 3,
-                "wave": 3,
-                "swing": 0
+                "wave": 3
             },
-            "startpos-copy": 90027479,
-            "showcase": ""
+            "startpos-copy": 90027479
         },
         "71220097": {
             "name": "Mastermind",
             "difficulty": 2,
             "skillsets": ["timings", "memory"],
+            "showcase": "https://www.youtube.com/watch?v=M8SoUDo6AQs",
             "xp": {
+                "chokepoints": 1,
                 "duals": 0,
                 "fastPaced": 2,
-                "ship": 2,
-                "chokepoints": 1,
+                "cps": 1,
                 "memory": 3,
                 "nerve": 1,
-                "cps": 1,
+                "ship": 2,
+                "swing": 0,
                 "timings": 3,
-                "wave": 2,
-                "swing": 0
+                "wave": 2
             },
-            "startpos-copy": 90028693,
-            "showcase": ""
+            "startpos-copy": 90028693
         },
         "7892386": {
             "name": "Mechanic Megaforce",
             "difficulty": 2,
             "skillsets": ["memory"],
+            "showcase": "https://www.youtube.com/watch?v=XIasC-Of3ck",
             "xp": {
-                "ship": 2,
-                "wave": 1,
-                "timings": 2,
-                "duals": 1,
                 "chokepoints": 2,
+                "duals": 1,
                 "fastPaced": 2,
+                "cps": 1,
                 "memory": 3,
                 "nerve": 2,
-                "cps": 1,
-                "swing": 0
+                "ship": 2,
+                "swing": 0,
+                "timings": 2,
+                "wave": 1
             },
-            "startpos-copy": 102700723,
-            "showcase": ""
+            "startpos-copy": 102700723
         },
         "62923992": {
             "name": "Sparkling Hope",
             "difficulty": 2,
             "skillsets": ["wave", "timings"],
+            "showcase": "https://www.youtube.com/watch?v=2gT_EFf7EX8",
             "xp": {
                 "chokepoints": 1,
                 "duals": 0,
@@ -2396,13 +2397,13 @@
                 "timings": 2,
                 "wave": 3
             },
-            "startpos-copy": 90953869,
-            "showcase": ""
+            "startpos-copy": 90953869
         },
         "15855959": {
             "name": "Psychosis",
             "difficulty": 2,
             "skillsets": ["ship", "wave"],
+            "showcase": "https://www.youtube.com/watch?v=Dui4omTlP_k",
             "xp": {
                 "chokepoints": 2,
                 "duals": 0,
@@ -2415,13 +2416,13 @@
                 "timings": 2,
                 "wave": 3
             },
-            "startpos-copy": 90122540,
-            "showcase": ""
+            "startpos-copy": 90122540
         },
         "62028241": {
             "name": "Eternelle Vehemence",
             "difficulty": 2,
             "skillsets": ["nerve-control"],
+            "showcase": "https://www.youtube.com/watch?v=zH2qIH25Iz0",
             "xp": {
                 "chokepoints": 2,
                 "duals": 1,
@@ -2434,27 +2435,26 @@
                 "timings": 2,
                 "wave": 2
             },
-            "startpos-copy": 90953893,
-            "showcase": ""
+            "startpos-copy": 90953893
         },
         "82210980": {
             "name": "overnight",
             "difficulty": 2,
             "skillsets": ["ship"],
+            "showcase": "https://www.youtube.com/watch?v=sq_JGZT0FTk",
             "xp": {
-                "duals": 0,
-                "cps": 1,
                 "chokepoints": 2,
-                "ship": 3,
+                "duals": 0,
                 "fastPaced": 2,
-                "nerve": 1,
-                "wave": 1,
-                "timings": 2,
+                "cps": 1,
                 "memory": 1,
-                "swing": 0
+                "nerve": 1,
+                "ship": 3,
+                "swing": 0,
+                "timings": 2,
+                "wave": 1
             },
-            "startpos-copy": 90028688,
-            "showcase": ""
+            "startpos-copy": 90028688
         },
         "4957691": {
             "name": "Windy Landscape",
@@ -7314,6 +7314,7 @@
             "name": "Late",
             "difficulty": 2,
             "skillsets": ["sp-jacher", "timings"],
+            "showcase": "https://www.youtube.com/watch?v=nDSPCA8aJFc",
             "xp": {
                 "chokepoints": 2,
                 "duals": 0,
@@ -7326,8 +7327,7 @@
                 "timings": 3,
                 "wave": 1
             },
-            "startpos-copy": 130093814,
-            "showcase": ""
+            "startpos-copy": 130093814
         },
         "67818901": {
             "name": "widder",
@@ -7343,6 +7343,7 @@
             "name": "Somniare",
             "difficulty": 2,
             "skillsets": ["sp-cork", "fast-paced", "high-cps"],
+            "showcase": "https://www.youtube.com/watch?v=UH1BZ-waup0",
             "xp": {
                 "chokepoints": 2,
                 "duals": 0,
@@ -7355,8 +7356,7 @@
                 "timings": 2,
                 "wave": 2
             },
-            "startpos-copy": 130124278,
-            "showcase": ""
+            "startpos-copy": 130124278
         },
         "92751949": {
             "name": "CRUNCHDOWN",
@@ -8316,7 +8316,7 @@
             "name": "Snowblind",
             "difficulty": 1,
             "skillsets": ["flow"],
-            "showcase": "",
+            "showcase": "https://www.youtube.com/watch?v=oIrf20BNmeY",
             "startpos-copy": 0
         },
         "8887523": {
@@ -9205,6 +9205,7 @@
             "name": "scissors",
             "difficulty": 2,
             "skillsets": ["duals"],
+            "showcase": "https://www.youtube.com/watch?v=Zp8tJy8qrbU",
             "xp": {
                 "chokepoints": 0,
                 "duals": 3,
@@ -9217,8 +9218,7 @@
                 "timings": 2,
                 "wave": 2
             },
-            "startpos-copy": 128932643,
-            "showcase": ""
+            "startpos-copy": 128932643
         },
         "90477539": {
             "name": "Saul Goodman",
@@ -9953,6 +9953,7 @@
             "name": "Mechanical RootS",
             "difficulty": 2,
             "skillsets": ["memory", "timings"],
+            "showcase": "https://www.youtube.com/watch?v=ytUF8rdZR0E",
             "xp": {
                 "chokepoints": 2,
                 "duals": 0,
@@ -9965,8 +9966,7 @@
                 "timings": 3,
                 "wave": 0
             },
-            "startpos-copy": 137313927,
-            "showcase": ""
+            "startpos-copy": 137313927
         },
         "90852190": {
             "name": "weaves of origin",
@@ -11063,6 +11063,7 @@
             "name": "U L T R A W I D E",
             "difficulty": 2,
             "skillsets": ["ship", "wave", "fast-paced"],
+            "showcase": "https://www.youtube.com/watch?v=41aV2bPRNQc",
             "xp": {
                 "chokepoints": 1,
                 "duals": 0,
@@ -11075,13 +11076,13 @@
                 "timings": 2,
                 "wave": 3
             },
-            "startpos-copy": 130070546,
-            "showcase": ""
+            "startpos-copy": 130070546
         },
         "124585003": {
             "name": "Flow",
             "difficulty": 2,
             "skillsets": ["duals"],
+            "showcase": "https://www.youtube.com/watch?v=B1b81OXEObg",
             "xp": {
                 "chokepoints": 2,
                 "duals": 3,
@@ -11094,8 +11095,7 @@
                 "timings": 2,
                 "wave": 2
             },
-            "startpos-copy": 130093482,
-            "showcase": ""
+            "startpos-copy": 130093482
         },
         "52663172": {
             "name": "Crisis Complex",
@@ -11368,6 +11368,7 @@
             "name": "lochness",
             "difficulty": 2,
             "skillsets": ["ship", "timings"],
+            "showcase": "https://www.youtube.com/watch?v=qxpjUA12hJU",
             "xp": {
                 "chokepoints": 2,
                 "duals": 0,
@@ -11380,13 +11381,13 @@
                 "timings": 3,
                 "wave": 0
             },
-            "startpos-copy": 137313924,
-            "showcase": ""
+            "startpos-copy": 137313924
         },
         "124166764": {
             "name": "Stellar Sands",
             "difficulty": 2,
             "skillsets": ["swing"],
+            "showcase": "https://www.youtube.com/watch?v=RVDNtsiZpas",
             "xp": {
                 "chokepoints": 2,
                 "duals": 0,
@@ -11399,13 +11400,13 @@
                 "timings": 2,
                 "wave": 0
             },
-            "startpos-copy": 136885265,
-            "showcase": ""
+            "startpos-copy": 136885265
         },
         "45176872": {
             "name": "Rothman Adventures",
             "difficulty": 2,
             "skillsets": ["high-cps"],
+            "showcase": "https://www.youtube.com/watch?v=puWTyFS8gII",
             "xp": {
                 "chokepoints": 1,
                 "duals": 0,
@@ -11418,13 +11419,13 @@
                 "timings": 2,
                 "wave": 1
             },
-            "startpos-copy": 137313911,
-            "showcase": ""
+            "startpos-copy": 137313911
         },
         "79747970": {
             "name": "theyaremanycolors",
             "difficulty": 2,
             "skillsets": ["nerve-control", "fast-paced"],
+            "showcase": "https://www.youtube.com/watch?v=pA5-9tJyj_0",
             "xp": {
                 "chokepoints": 1,
                 "duals": 0,
@@ -11437,13 +11438,13 @@
                 "timings": 1,
                 "wave": 2
             },
-            "startpos-copy": 137313934,
-            "showcase": ""
+            "startpos-copy": 137313934
         },
         "18156693": {
             "name": "Chrono Sanctuary",
             "difficulty": 2,
             "skillsets": ["overall"],
+            "showcase": "https://www.youtube.com/watch?v=p1H6966rYwk",
             "xp": {
                 "chokepoints": 2,
                 "duals": 2,
@@ -11456,8 +11457,7 @@
                 "timings": 2,
                 "wave": 2
             },
-            "startpos-copy": 137313939,
-            "showcase": ""
+            "startpos-copy": 137313939
         },
         "86522027": {
             "name": "Kororinpa",
@@ -11685,6 +11685,7 @@
             "name": "Octagon Force",
             "difficulty": 2,
             "skillsets": ["overall"],
+            "showcase": "https://www.youtube.com/watch?v=kBO9u5XQPb0",
             "xp": {
                 "chokepoints": 2,
                 "duals": 3,
@@ -11697,13 +11698,13 @@
                 "timings": 2,
                 "wave": 2
             },
-            "startpos-copy": 142203526,
-            "showcase": ""
+            "startpos-copy": 142203526
         },
         "111205474": {
             "name": "Thermal Madness",
             "difficulty": 2,
             "skillsets": ["2p"],
+            "showcase": "https://www.youtube.com/watch?v=RBn1ZnVTIoU",
             "xp": {
                 "chokepoints": 1,
                 "duals": 3,
@@ -11716,8 +11717,7 @@
                 "timings": 1,
                 "wave": 2
             },
-            "startpos-copy": 142254534,
-            "showcase": ""
+            "startpos-copy": 142254534
         },
         "63644607": {
             "name": "Bit Byte",
@@ -12095,77 +12095,77 @@
             "name": "Virtual Reality",
             "difficulty": 0,
             "skillsets": ["fast-paced"],
-            "showcase": "",
+            "showcase": "https://www.youtube.com/watch?v=VTgSrcLT08s",
             "startpos-copy": 0
         },
         "110610038": {
             "name": "NEXT CAB SOON",
             "difficulty": 0,
             "skillsets": ["overall"],
-            "showcase": "",
+            "showcase": "https://www.youtube.com/watch?v=zAuyuKmhUEo",
             "startpos-copy": 0
         },
         "63744781": {
             "name": "City Rush",
             "difficulty": 1,
             "skillsets": ["nerve-control"],
-            "showcase": "",
+            "showcase": "https://www.youtube.com/watch?v=mOYpw6fQ7qc",
             "startpos-copy": 0
         },
         "17169423": {
             "name": "GrindZone",
             "difficulty": 2,
             "skillsets": ["overall"],
-            "showcase": "",
+            "showcase": "https://www.youtube.com/watch?v=I-cTRd_HZv8",
             "startpos-copy": 0
         },
         "130845188": {
             "name": "ARE WE STILL FRIENDS",
             "difficulty": 4,
             "skillsets": ["timings", "ship"],
-            "showcase": "",
+            "showcase": "https://www.youtube.com/watch?v=9FqkWzvBIj0",
             "startpos-copy": 0
         },
         "94353238": {
             "name": "headlock",
             "difficulty": 5,
             "skillsets": ["2p"],
-            "showcase": "",
+            "showcase": "https://www.youtube.com/watch?v=YDxkeOhbIK4",
             "startpos-copy": 0
         },
         "119744734": {
             "name": "THE GLITCHTON",
             "difficulty": 5,
             "skillsets": ["2p", "fast-paced"],
-            "showcase": "",
+            "showcase": "https://www.youtube.com/watch?v=ZBrdq9bep6Y",
             "startpos-copy": 0
         },
         "113877888": {
             "name": "Sky",
             "difficulty": 3,
             "skillsets": ["learny"],
-            "showcase": "",
+            "showcase": "https://www.youtube.com/watch?v=L953cTwhfvg",
             "startpos-copy": 0
         },
         "110233248": {
             "name": "Between Stations",
             "difficulty": 2,
             "skillsets": ["timings", "memory"],
-            "showcase": "",
+            "showcase": "https://www.youtube.com/watch?v=lgX9N0HwarA",
             "startpos-copy": 0
         },
         "146171740": {
             "name": "Princess Demon",
             "difficulty": 0,
             "skillsets": ["nerve-control"],
-            "showcase": "",
+            "showcase": "https://www.youtube.com/watch?v=LfnC9Q0Zccg",
             "startpos-copy": 0
         },
         "96042826": {
             "name": "Stardive",
             "difficulty": 0,
             "skillsets": ["ship", "learny"],
-            "showcase": "",
+            "showcase": "https://www.youtube.com/watch?v=uMksmFs1d0o",
             "startpos-copy": 0
         }
     },
