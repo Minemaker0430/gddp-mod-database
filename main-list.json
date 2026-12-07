@@ -1190,7 +1190,7 @@
         "year": 2022,
         "levelIDs": [69601365, 8469744, 5875660, 29917082, 10505306, 61997741]
     }],
-    "database-version": 278,
+    "database-version": 279,
     "level-data": {
         "65765662": {
             "name": "iS",
@@ -4955,20 +4955,20 @@
             "name": "Yatagarasu",
             "difficulty": 9,
             "skillsets": ["nerve-control"],
+            "showcase": "",
             "xp": {
-                "duals": 2,
-                "memory": 1,
-                "ship": 2,
-                "cps": 0,
-                "chokepoints": 1,
-                "wave": 1,
+                "chokepoints": 2,
+                "duals": 0,
                 "fastPaced": 1,
+                "cps": 0,
+                "memory": 1,
                 "nerve": 3,
+                "ship": 2,
+                "swing": 1,
                 "timings": 2,
-                "swing": 2
+                "wave": 1
             },
-            "startpos-copy": 108040931,
-            "showcase": ""
+            "startpos-copy": 108040931
         },
         "77310650": {
             "name": "GONER",
