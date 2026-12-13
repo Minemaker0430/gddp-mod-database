@@ -1190,7 +1190,7 @@
         "year": 2022,
         "levelIDs": [69601365, 8469744, 5875660, 29917082, 10505306, 61997741]
     }],
-    "database-version": 280,
+    "database-version": 282,
     "level-data": {
         "65765662": {
             "name": "iS",
@@ -9076,7 +9076,9 @@
         "50026818": {
             "name": "Overlord",
             "difficulty": 5,
-            "skillsets": ["sp-kria"]
+            "skillsets": ["sp-krtar", "sp-lia"],
+            "showcase": "",
+            "startpos-copy": 0
         },
         "95916696": {
             "name": "Sleep Forever",
@@ -12462,7 +12464,7 @@
             "display-name": "Croma",
             "type": "special",
             "description": "This level was chosen for the Twelve Demons of Christmas by Croma.",
-            "sprite": "DP_Skill_Krtar"
+            "sprite": "DP_Skill_Croma"
         },
         "sp-starfruit": {
             "display-name": "StarfruitGamer",
@@ -12486,13 +12488,7 @@
             "display-name": "StephenPlays",
             "type": "special",
             "description": "This level was chosen for the Twelve Demons of Christmas by StephenPlays.",
-            "sprite": "DP_Skill_GenericUser"
-        },
-        "sp-kria": {
-            "display-name": "Kria",
-            "type": "special",
-            "description": "This level was chosen for the Twelve Demons of Christmas by Krtar and Lia. #Kria",
-            "sprite": "DP_Skill_Kria"
+            "sprite": "DP_Skill_Stephen"
         },
         "sp-minigame": {
             "display-name": "Minigame",
@@ -12508,8 +12504,8 @@
         },
         "plat-gimmicky": {
             "display-name": "Gimmicky",
-            "type": "platformer",
-            "description": "This level contains some gimmicky mechanics.\n\n(Platformer Only)",
+            "type": "misc",
+            "description": "This level contains some gimmicky mechanics.",
             "sprite": "DP_Skill_Gimmicky"
         },
         "sp-mocha": {
