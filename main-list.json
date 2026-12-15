@@ -360,7 +360,7 @@
         "description": "Pack Description",
         "sprite": "DP_12DoC2026",
         "saveID": "12doc-2026",
-        "levelIDs": [113780375, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+        "levelIDs": [113780375, 18598146, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
         "textEffects": {
             "textColor": {
                 "r": 255,
@@ -1209,7 +1209,7 @@
         "year": 2022,
         "levelIDs": [69601365, 8469744, 5875660, 29917082, 10505306, 61997741]
     }],
-    "database-version": 285,
+    "database-version": 286,
     "level-data": {
         "65765662": {
             "name": "iS",
@@ -12195,6 +12195,13 @@
             "skillsets": ["sp-elohmrow"],
             "showcase": "https://youtu.be/9WsxTBKmKbk",
             "startpos-copy": 153977329
+        },
+        "18598146": {
+            "name": "Endorphin Rush",
+            "difficulty": 0,
+            "skillsets": ["sp-iron"],
+            "showcase": "https://youtu.be/Zxyw-k5rZRk",
+            "startpos-copy": 0
         }
     },
     "skillset-data": {
