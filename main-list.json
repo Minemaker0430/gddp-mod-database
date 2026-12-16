@@ -1209,7 +1209,7 @@
         "year": 2022,
         "levelIDs": [69601365, 8469744, 5875660, 29917082, 10505306, 61997741]
     }],
-    "database-version": 293,
+    "database-version": 295,
     "level-data": {
         "65765662": {
             "name": "iS",
@@ -12206,7 +12206,7 @@
         "108721760": {
             "name": "bunny",
             "difficulty": 0,
-            "skillsets": [],
+            "skillsets": ["SP-Chloe", "sp-randomgal"],
             "showcase": "https://www.youtube.com/watch?v=NUp-CEQ2vIQ",
             "startpos-copy": 154067833
         }
@@ -12578,11 +12578,17 @@
             "description": "This level was chosen for the Twelve Demons of Christmas by qKitti.",
             "sprite": "DP_Skill_qKitti"
         },
-        "new-skill": {
+        "SP-Chloe": {
             "display-name": "RedChloe",
             "type": "special",
             "description": "This level was chosen for the 12 Demons of Christmas by Chloe",
             "sprite": "DP_Skill_Chloe"
+        },
+        "sp-randomgal": {
+            "display-name": "RandomGal",
+            "type": "special",
+            "description": "This level was chosen for the 12 Demons of Christmas by RandomGal",
+            "sprite": "DP_Skill_RandomGal"
         }
     },
     "medals": {
