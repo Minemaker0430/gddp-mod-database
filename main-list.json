@@ -357,7 +357,7 @@
     }],
     "bonus": [{
         "name": "12 Demons of Christmas (2026)",
-        "description": "Pack Description",
+        "description": "12 Demons leading up to Christmas, each picked by different staff members!",
         "sprite": "DP_12DoC2026",
         "saveID": "12doc-2026",
         "levelIDs": [113780375, 18598146, 108721760, 0, 0, 0, 0, 0, 0, 0, 0, 0],
@@ -1209,7 +1209,7 @@
         "year": 2022,
         "levelIDs": [69601365, 8469744, 5875660, 29917082, 10505306, 61997741]
     }],
-    "database-version": 295,
+    "database-version": 296,
     "level-data": {
         "65765662": {
             "name": "iS",
@@ -12581,13 +12581,13 @@
         "SP-Chloe": {
             "display-name": "RedChloe",
             "type": "special",
-            "description": "This level was chosen for the 12 Demons of Christmas by Chloe",
+            "description": "This level was chosen for the Twelve Demons of Christmas by Chloe.",
             "sprite": "DP_Skill_Chloe"
         },
         "sp-randomgal": {
             "display-name": "RandomGal",
             "type": "special",
-            "description": "This level was chosen for the 12 Demons of Christmas by RandomGal",
+            "description": "This level was chosen for the Twelve Demons of Christmas by RandomGal.",
             "sprite": "DP_Skill_RandomGal"
         }
     },
