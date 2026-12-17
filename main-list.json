@@ -360,7 +360,7 @@
         "description": "12 Demons leading up to Christmas, each picked by different staff members!",
         "sprite": "DP_12DoC2026",
         "saveID": "12doc-2026",
-        "levelIDs": [113780375, 18598146, 108721760, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+        "levelIDs": [113780375, 18598146, 108721760, 92339490, 0, 0, 0, 0, 0, 0, 0, 0],
         "textEffects": {
             "textColor": {
                 "r": 255,
@@ -1209,7 +1209,7 @@
         "year": 2022,
         "levelIDs": [69601365, 8469744, 5875660, 29917082, 10505306, 61997741]
     }],
-    "database-version": 296,
+    "database-version": 297,
     "level-data": {
         "65765662": {
             "name": "iS",
@@ -12209,6 +12209,13 @@
             "skillsets": ["SP-Chloe", "sp-randomgal"],
             "showcase": "https://www.youtube.com/watch?v=NUp-CEQ2vIQ",
             "startpos-copy": 154067833
+        },
+        "92339490": {
+            "name": "Iridescent Glee",
+            "difficulty": 1,
+            "skillsets": ["sp-themetalicangel", "sp-clood"],
+            "showcase": "https://youtu.be/ZdC9gNzncAY",
+            "startpos-copy": 0
         }
     },
     "skillset-data": {
@@ -12589,6 +12596,18 @@
             "type": "special",
             "description": "This level was chosen for the Twelve Demons of Christmas by RandomGal.",
             "sprite": "DP_Skill_RandomGal"
+        },
+        "sp-themetalicangel": {
+            "display-name": "TheMetalicAngel",
+            "type": "none",
+            "description": "This level was chosen for the Twelve Demons of Christmas by TheMetalicAngel.",
+            "sprite": "DP_Skill_GenericUser"
+        },
+        "sp-clood": {
+            "display-name": "Clood",
+            "type": "none",
+            "description": "This level was chosen for the Twelve Demons of Christmas by Clood.",
+            "sprite": "DP_Skill_Clood"
         }
     },
     "medals": {
