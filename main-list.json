@@ -1209,7 +1209,7 @@
         "year": 2022,
         "levelIDs": [69601365, 8469744, 5875660, 29917082, 10505306, 61997741]
     }],
-    "database-version": 302,
+    "database-version": 303,
     "level-data": {
         "65765662": {
             "name": "iS",
@@ -12619,13 +12619,13 @@
         "glungus": {
             "display-name": "Glungus",
             "type": "special",
-            "description": "This level was chosen for the 12 Demons of Christmas by Glungus",
+            "description": "This level was chosen for the Twelve Demons of Christmas by Glungus.",
             "sprite": "DP_Skill_Glungus"
         },
         "flings": {
             "display-name": "TheRealFlingus",
             "type": "special",
-            "description": "This level was chosen for the 12 Demons of Christmas by Flingus",
+            "description": "This level was chosen for the Twelve Demons of Christmas by Flingus.",
             "sprite": "DP_Skill_flingus"
         }
     },
