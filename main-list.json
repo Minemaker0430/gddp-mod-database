@@ -360,7 +360,7 @@
         "description": "12 Demons leading up to Christmas, each picked by different staff members!",
         "sprite": "DP_12DoC2026",
         "saveID": "12doc-2026",
-        "levelIDs": [113780375, 18598146, 108721760, 92339490, 80560662, 59391556, 0, 0, 0, 0, 0, 0],
+        "levelIDs": [113780375, 18598146, 108721760, 92339490, 80560662, 59391556, 128078478, 0, 0, 0, 0, 0],
         "textEffects": {
             "textColor": {
                 "r": 255,
@@ -1209,7 +1209,7 @@
         "year": 2022,
         "levelIDs": [69601365, 8469744, 5875660, 29917082, 10505306, 61997741]
     }],
-    "database-version": 305,
+    "database-version": 310,
     "level-data": {
         "65765662": {
             "name": "iS",
@@ -12229,7 +12229,14 @@
             "difficulty": 1,
             "skillsets": ["sp-landet", "sp-mk4578"],
             "showcase": "https://youtu.be/DYPowUeNz28",
-            "startpos-copy": 0
+            "startpos-copy": 154309461
+        },
+        "128078478": {
+            "name": "Ampere",
+            "difficulty": 2,
+            "skillsets": ["sp-corrupted", "ceru"],
+            "showcase": "https://www.youtube.com/watch?v=ooAlEp2slfQ",
+            "startpos-copy": 154309482
         }
     },
     "skillset-data": {
@@ -12640,6 +12647,12 @@
             "type": "special",
             "description": "This level was chosen for the Twelve Demons of Christmas by Flingus.",
             "sprite": "DP_Skill_flingus"
+        },
+        "ceru": {
+            "display-name": "ceruulean",
+            "type": "special",
+            "description": "This level was chosen for the 12 Demons of Christmas by ceruulean",
+            "sprite": "DP_Skill_ceruulean"
         }
     },
     "medals": {
