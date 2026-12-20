@@ -360,7 +360,7 @@
         "description": "12 Demons leading up to Christmas, each picked by different staff members!",
         "sprite": "DP_12DoC2026",
         "saveID": "12doc-2026",
-        "levelIDs": [113780375, 18598146, 108721760, 92339490, 80560662, 0, 0, 0, 0, 0, 0, 0],
+        "levelIDs": [113780375, 18598146, 108721760, 92339490, 80560662, 59391556, 0, 0, 0, 0, 0, 0],
         "textEffects": {
             "textColor": {
                 "r": 255,
@@ -1209,7 +1209,7 @@
         "year": 2022,
         "levelIDs": [69601365, 8469744, 5875660, 29917082, 10505306, 61997741]
     }],
-    "database-version": 303,
+    "database-version": 305,
     "level-data": {
         "65765662": {
             "name": "iS",
@@ -12220,9 +12220,16 @@
         "80560662": {
             "name": "HEMI",
             "difficulty": 1,
-            "skillsets": ["glungus", "flings"],
+            "skillsets": ["sp-glungus", "sp-flingus"],
             "showcase": "https://youtu.be/A3riVFMaqIc",
             "startpos-copy": 154176110
+        },
+        "59391556": {
+            "name": "Judgement",
+            "difficulty": 1,
+            "skillsets": ["sp-landet", "sp-mk4578"],
+            "showcase": "https://youtu.be/DYPowUeNz28",
+            "startpos-copy": 0
         }
     },
     "skillset-data": {
@@ -12616,13 +12623,19 @@
             "description": "This level was chosen for the Twelve Demons of Christmas by Clood.",
             "sprite": "DP_Skill_Clood"
         },
-        "glungus": {
+        "sp-glungus": {
             "display-name": "Glungus",
             "type": "special",
             "description": "This level was chosen for the Twelve Demons of Christmas by Glungus.",
             "sprite": "DP_Skill_Glungus"
         },
-        "flings": {
+        "sp-mk4578": {
+            "display-name": "mk4578",
+            "type": "special",
+            "description": "This level was chosen for the Twelve Demons of Christmas by mk4578.",
+            "sprite": "DP_Skill_mk4578"
+        },
+        "sp-flingus": {
             "display-name": "TheRealFlingus",
             "type": "special",
             "description": "This level was chosen for the Twelve Demons of Christmas by Flingus.",
@@ -12692,5 +12705,6 @@
             "requirement": 13,
             "color": [255, 90, 255]
         }]
-    }
+    },
+    "glungus": {}
 }
