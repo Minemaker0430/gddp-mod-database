@@ -1209,7 +1209,7 @@
         "year": 2022,
         "levelIDs": [69601365, 8469744, 5875660, 29917082, 10505306, 61997741]
     }],
-    "database-version": 316,
+    "database-version": 317,
     "level-data": {
         "65765662": {
             "name": "iS",
@@ -11968,36 +11968,42 @@
             "name": "Tennessine",
             "difficulty": 0,
             "skillsets": ["flow"],
+            "showcase": "https://www.youtube.com/watch?v=wysQuztkcJ0",
             "startpos-copy": 148137215
         },
         "27990000": {
             "name": "Lanthanium",
             "difficulty": 0,
             "skillsets": ["fast-paced", "chokepoints"],
+            "showcase": "https://www.youtube.com/watch?v=381GL-3TzpY",
             "startpos-copy": 148137347
         },
         "85695827": {
             "name": "Iodine",
             "difficulty": 1,
             "skillsets": ["2p", "nerve-control"],
+            "showcase": "https://www.youtube.com/watch?v=oT4UFD-8ciY",
             "startpos-copy": 148139819
         },
         "78361312": {
             "name": "Bismuth",
             "difficulty": 2,
             "skillsets": ["wave", "learny"],
+            "showcase": "https://www.youtube.com/watch?v=jy4tT2ZaD6c",
             "startpos-copy": 148137115
         },
         "129709739": {
             "name": "Arsenic",
             "difficulty": 3,
             "skillsets": ["overall"],
+            "showcase": "https://www.youtube.com/watch?v=3Q3h-c4LelM",
             "startpos-copy": 0
         },
         "86754759": {
             "name": "Carbon",
             "difficulty": 5,
             "skillsets": ["nerve-control", "timings"],
+            "showcase": "https://www.youtube.com/watch?v=iKAZwb8i5Dw",
             "startpos-copy": 148137206
         },
         "91674875": {
@@ -12080,36 +12086,42 @@
             "name": "3AVNCNMOCT6",
             "difficulty": 5,
             "skillsets": ["memory"],
+            "showcase": "https://www.youtube.com/watch?v=nD_YkkuXjA4",
             "startpos-copy": 149968369
         },
         "76745253": {
             "name": "ENTITY",
             "difficulty": 4,
             "skillsets": ["memory"],
+            "showcase": "https://www.youtube.com/watch?v=CcfyI-Y3ZRU",
             "startpos-copy": 149968566
         },
         "78625754": {
             "name": "NEEDLES",
             "difficulty": 2,
             "skillsets": ["overall"],
+            "showcase": "https://www.youtube.com/watch?v=5iklbRm544g",
             "startpos-copy": 149968487
         },
         "136166417": {
             "name": "The Crossing",
             "difficulty": 0,
-            "skillsets": ["sp-unique", "memory"],
+            "skillsets": ["gimmicky", "memory"],
+            "showcase": "https://www.youtube.com/watch?v=2PnZQlHMSeQ",
             "startpos-copy": 0
         },
         "127602122": {
             "name": "0 exit",
             "difficulty": 0,
             "skillsets": ["overall"],
+            "showcase": "https://www.youtube.com/watch?v=2dH7A_Cxhmk",
             "startpos-copy": 0
         },
         "113697434": {
             "name": "MustFeedMustConsume",
             "difficulty": 1,
             "skillsets": ["timings"],
+            "showcase": "https://www.youtube.com/watch?v=4tE6815IAOc",
             "startpos-copy": 149968439
         },
         "96705689": {
@@ -12731,7 +12743,5 @@
             "requirement": 13,
             "color": [255, 90, 255]
         }]
-    },
-    "glungus": {},
-    "ceru": {}
+    }
 }
