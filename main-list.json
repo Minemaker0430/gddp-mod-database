@@ -1209,7 +1209,7 @@
         "year": 2022,
         "levelIDs": [69601365, 8469744, 5875660, 29917082, 10505306, 61997741]
     }],
-    "database-version": 312,
+    "database-version": 316,
     "level-data": {
         "65765662": {
             "name": "iS",
@@ -9287,7 +9287,7 @@
         "106226014": {
             "name": "UPPIES",
             "difficulty": 0,
-            "skillsets": ["plat-gimmicky"]
+            "skillsets": ["gimmicky"]
         },
         "26960030": {
             "name": "Nemesis",
@@ -10447,7 +10447,7 @@
         "109908097": {
             "name": "Orb Master",
             "difficulty": 1,
-            "skillsets": ["plat-gimmicky"]
+            "skillsets": ["gimmicky"]
         },
         "113276574": {
             "name": "Forgotten Metropolis",
@@ -12206,7 +12206,7 @@
         "108721760": {
             "name": "bunny",
             "difficulty": 0,
-            "skillsets": ["SP-Chloe", "sp-randomgal"],
+            "skillsets": ["sp-chloe", "sp-randomgal"],
             "showcase": "https://www.youtube.com/watch?v=NUp-CEQ2vIQ",
             "startpos-copy": 154067833
         },
@@ -12234,7 +12234,7 @@
         "128078478": {
             "name": "Ampere",
             "difficulty": 2,
-            "skillsets": ["sp-corrupted", "ceru"],
+            "skillsets": ["sp-corrupted", "sp-ceruulean"],
             "showcase": "https://www.youtube.com/watch?v=ooAlEp2slfQ",
             "startpos-copy": 154309482
         },
@@ -12577,12 +12577,6 @@
             "description": "Rest in Peace.\n\n<3",
             "sprite": "DP_Skill_Michigun"
         },
-        "plat-gimmicky": {
-            "display-name": "Gimmicky",
-            "type": "misc",
-            "description": "This level contains some gimmicky mechanics.",
-            "sprite": "DP_Skill_Gimmicky"
-        },
         "sp-mocha": {
             "display-name": "Mocha",
             "type": "special",
@@ -12612,12 +12606,6 @@
             "type": "special",
             "description": "This level was chosen for the Twelve Demons of Christmas by qKitti.",
             "sprite": "DP_Skill_qKitti"
-        },
-        "SP-Chloe": {
-            "display-name": "RedChloe",
-            "type": "special",
-            "description": "This level was chosen for the Twelve Demons of Christmas by Chloe.",
-            "sprite": "DP_Skill_Chloe"
         },
         "sp-randomgal": {
             "display-name": "RandomGal",
@@ -12655,11 +12643,29 @@
             "description": "This level was chosen for the Twelve Demons of Christmas by Flingus.",
             "sprite": "DP_Skill_flingus"
         },
-        "ceru": {
+        "sp-ceruulean": {
             "display-name": "ceruulean",
             "type": "special",
-            "description": "This level was chosen for the 12 Demons of Christmas by ceruulean",
+            "description": "This level was chosen for the Twelve Demons of Christmas by ceruulean.",
             "sprite": "DP_Skill_ceruulean"
+        },
+        "sp-graceful": {
+            "display-name": "Graceful",
+            "type": "special",
+            "description": "This level was chosen for the 12 Demons of Christmas by Graceful.",
+            "sprite": "DP_Skill_graceful"
+        },
+        "gimmicky": {
+            "display-name": "Gimmicky",
+            "type": "misc",
+            "description": "This level contains some gimmicky mechanics.",
+            "sprite": "DP_Skill_Gimmicky"
+        },
+        "sp-chloe": {
+            "display-name": "RedChloe",
+            "type": "special",
+            "description": "This level was chosen for the Twelve Demons of Christmas by Chloe.",
+            "sprite": "DP_Skill_Chloe"
         }
     },
     "medals": {
@@ -12726,5 +12732,6 @@
             "color": [255, 90, 255]
         }]
     },
-    "glungus": {}
+    "glungus": {},
+    "ceru": {}
 }
