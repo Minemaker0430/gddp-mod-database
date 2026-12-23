@@ -360,7 +360,7 @@
         "description": "12 Demons leading up to Christmas, each picked by different staff members!",
         "sprite": "DP_12DoC2026",
         "saveID": "12doc-2026",
-        "levelIDs": [113780375, 18598146, 108721760, 92339490, 80560662, 59391556, 128078478, 14321727, 0, 0, 0, 0],
+        "levelIDs": [113780375, 18598146, 108721760, 92339490, 80560662, 59391556, 128078478, 14321727, 10092715, 0, 0, 0],
         "textEffects": {
             "textColor": {
                 "r": 255,
@@ -1209,7 +1209,7 @@
         "year": 2022,
         "levelIDs": [69601365, 8469744, 5875660, 29917082, 10505306, 61997741]
     }],
-    "database-version": 317,
+    "database-version": 318,
     "level-data": {
         "65765662": {
             "name": "iS",
@@ -12256,6 +12256,13 @@
             "skillsets": ["sp-cyclo", "sp-smilebullet"],
             "showcase": "https://youtu.be/RuVhfczyTio",
             "startpos-copy": 154351340
+        },
+        "10092715": {
+            "name": "Tempest",
+            "difficulty": 2,
+            "skillsets": ["sp-croma", "sp-mauv"],
+            "showcase": "https://youtu.be/ipqPwjLDjzQ",
+            "startpos-copy": 0
         }
     },
     "skillset-data": {
