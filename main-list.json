@@ -360,7 +360,7 @@
         "description": "12 Demons leading up to Christmas, each picked by different staff members!",
         "sprite": "DP_12DoC2026",
         "saveID": "12doc-2026",
-        "levelIDs": [113780375, 18598146, 108721760, 92339490, 80560662, 59391556, 128078478, 14321727, 10092715, 94406576, 131441647, 0],
+        "levelIDs": [113780375, 18598146, 108721760, 92339490, 80560662, 59391556, 128078478, 14321727, 10092715, 94406576, 131441647, 127305966],
         "textEffects": {
             "textColor": {
                 "r": 255,
@@ -1209,7 +1209,7 @@
         "year": 2022,
         "levelIDs": [69601365, 8469744, 5875660, 29917082, 10505306, 61997741]
     }],
-    "database-version": 321,
+    "database-version": 322,
     "level-data": {
         "65765662": {
             "name": "iS",
@@ -12277,6 +12277,13 @@
             "skillsets": ["sp-starfruit", "sp-hypurdash", "duals"],
             "showcase": "https://youtu.be/IQuBjm9ZqFM",
             "startpos-copy": 154533921
+        },
+        "127305966": {
+            "name": "Fallen Horizon",
+            "difficulty": 5,
+            "skillsets": ["sp-stephen", "sp-hydra"],
+            "showcase": "https://youtu.be/VdKCf_ddjHs",
+            "startpos-copy": 0
         }
     },
     "skillset-data": {
@@ -12699,6 +12706,12 @@
             "type": "special",
             "description": "This level was chosen for the Twelve Demons of Christmas by Chloe.",
             "sprite": "DP_Skill_Chloe"
+        },
+        "sp-hydra": {
+            "display-name": "Hydra",
+            "type": "special",
+            "description": "This level was chosen for the Twelve Demons of Christmas by Hydra.",
+            "sprite": "DP_Skill_Hydra"
         }
     },
     "medals": {
