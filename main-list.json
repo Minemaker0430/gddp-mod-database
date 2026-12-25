@@ -1209,7 +1209,7 @@
         "year": 2022,
         "levelIDs": [69601365, 8469744, 5875660, 29917082, 10505306, 61997741]
     }],
-    "database-version": 323,
+    "database-version": 324,
     "level-data": {
         "65765662": {
             "name": "iS",
@@ -12602,7 +12602,7 @@
         "sp-stephen": {
             "display-name": "Stephen",
             "type": "special",
-            "description": "This level was chosen for the Twelve Demons of Christmas by StephenPlays.",
+            "description": "This level was chosen for the Twelve Demons of Christmas by Stephen.",
             "sprite": "DP_Skill_Stephen"
         },
         "sp-minigame": {
