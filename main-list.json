@@ -1209,7 +1209,7 @@
         "year": 2022,
         "levelIDs": [69601365, 8469744, 5875660, 29917082, 10505306, 61997741]
     }],
-    "database-version": 324,
+    "database-version": 325,
     "level-data": {
         "65765662": {
             "name": "iS",
@@ -1909,7 +1909,7 @@
         "86665617": {
             "name": "Cant Let vulc",
             "difficulty": 1,
-            "skillsets": ["overall"],
+            "skillsets": ["fast-paced"],
             "showcase": "https://www.youtube.com/watch?v=hkV7M_aIcRQ",
             "xp": {
                 "chokepoints": 1,
