@@ -1209,7 +1209,7 @@
         "year": 2022,
         "levelIDs": [69601365, 8469744, 5875660, 29917082, 10505306, 61997741]
     }],
-    "database-version": 327,
+    "database-version": 328,
     "level-data": {
         "65765662": {
             "name": "iS",
@@ -1767,7 +1767,7 @@
                 "ship": 2,
                 "swing": 0,
                 "timings": 2,
-                "wave": 2
+                "wave": 3
             },
             "startpos-copy": 90020179
         },
