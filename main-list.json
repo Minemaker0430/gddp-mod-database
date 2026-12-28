@@ -18,7 +18,7 @@
         "sprite": "DP_Bronze",
         "plusSprite": "DP_BronzePlus",
         "saveID": "bronze",
-        "levelIDs": [110959028, 74449, 71114971, 24380303, 77492867, 78079575, 76280532, 77614559, 79238456, 58002670, 67113181, 86155700, 102824936, 98065104, 7016598, 107020156, 100417573, 76158198, 77831655, 14975695, 18834999, 86665617, 63454942, 23300671, 110790559, 99220012, 25706351, 3471703, 91674875, 9287687],
+        "levelIDs": [110959028, 74449, 71114971, 24380303, 139909378, 77492867, 78079575, 76280532, 77614559, 79238456, 96068816, 58002670, 86155700, 102824936, 98065104, 73963102, 107020156, 76158198, 77831655, 14975695, 18834999, 86665617, 23300671, 110790559, 25706351, 3471703, 149408336, 91674875, 79655559, 9287687],
         "reqLevels": 12,
         "textEffects": {
             "textColor": [121, 66, 0],
@@ -264,7 +264,7 @@
         "sprite": "DP_Bronze",
         "plusSprite": "DP_BronzePlus",
         "saveID": "legacy-bronze",
-        "levelIDs": [43010906, 83444471, 27786218, 62133870, 47853491, 62378908, 4318253, 27024880, 5875660, 5433594, 97557640, 30157349, 16500835, 7705437, 47611766, 33618850, 23595034, 58939191, 18994125],
+        "levelIDs": [99220012, 63454942, 100417573, 7016598, 67113181, 43010906, 83444471, 27786218, 62133870, 47853491, 62378908, 4318253, 27024880, 5875660, 5433594, 97557640, 30157349, 16500835, 7705437, 47611766, 33618850, 23595034, 58939191, 18994125],
         "mainPack": 1
     }, {
         "name": "Legacy Silver",
@@ -1209,7 +1209,7 @@
         "year": 2022,
         "levelIDs": [69601365, 8469744, 5875660, 29917082, 10505306, 61997741]
     }],
-    "database-version": 326,
+    "database-version": 327,
     "level-data": {
         "65765662": {
             "name": "iS",
@@ -1776,18 +1776,6 @@
             "difficulty": 1,
             "skillsets": ["flow"],
             "showcase": "https://www.youtube.com/watch?v=AL0Ow0horMk",
-            "xp": {
-                "chokepoints": 2,
-                "duals": 2,
-                "fastPaced": 2,
-                "cps": 2,
-                "memory": 2,
-                "nerve": 2,
-                "ship": 1,
-                "swing": 0,
-                "timings": 1,
-                "wave": 0
-            },
             "startpos-copy": 90018889
         },
         "86155700": {
@@ -1821,18 +1809,6 @@
             "difficulty": 1,
             "skillsets": ["overall"],
             "showcase": "https://www.youtube.com/watch?v=cMYHsF46zBY",
-            "xp": {
-                "chokepoints": 2,
-                "duals": 2,
-                "fastPaced": 1,
-                "cps": 1,
-                "memory": 2,
-                "nerve": 1,
-                "ship": 2,
-                "swing": 0,
-                "timings": 2,
-                "wave": 2
-            },
             "startpos-copy": 114174561
         },
         "83444471": {
@@ -1890,7 +1866,7 @@
         "18834999": {
             "name": "VeritY",
             "difficulty": 1,
-            "skillsets": ["duals"],
+            "skillsets": ["overall"],
             "showcase": "https://www.youtube.com/watch?v=w9TPpP93P5k",
             "xp": {
                 "chokepoints": 2,
@@ -1937,18 +1913,6 @@
             "difficulty": 1,
             "skillsets": ["overall"],
             "showcase": "https://www.youtube.com/watch?v=k3QHavZLE1k",
-            "xp": {
-                "chokepoints": 1,
-                "duals": 2,
-                "fastPaced": 1,
-                "cps": 2,
-                "memory": 2,
-                "nerve": 2,
-                "ship": 2,
-                "swing": 1,
-                "timings": 2,
-                "wave": 2
-            },
             "startpos-copy": 90020884
         },
         "23300671": {
@@ -2070,18 +2034,6 @@
             "difficulty": 1,
             "skillsets": ["swing"],
             "showcase": "https://www.youtube.com/watch?v=fIAgw6IXYvw",
-            "xp": {
-                "chokepoints": 2,
-                "duals": 0,
-                "fastPaced": 1,
-                "cps": 1,
-                "memory": 2,
-                "nerve": 2,
-                "ship": 2,
-                "swing": 2,
-                "timings": 2,
-                "wave": 0
-            },
             "startpos-copy": 130049478
         },
         "99220012": {
@@ -2089,18 +2041,6 @@
             "difficulty": 1,
             "skillsets": ["swing", "learny"],
             "showcase": "https://www.youtube.com/watch?v=s7xxhYYn-TQ",
-            "xp": {
-                "chokepoints": 2,
-                "duals": 0,
-                "fastPaced": 3,
-                "cps": 2,
-                "memory": 3,
-                "nerve": 3,
-                "ship": 2,
-                "swing": 3,
-                "timings": 3,
-                "wave": 1
-            },
             "startpos-copy": 115678790
         },
         "110790559": {
@@ -7529,7 +7469,21 @@
         "73963102": {
             "name": "BREAKER ROOM",
             "difficulty": 1,
-            "skillsets": ["sp-elohmrow"]
+            "skillsets": ["sp-elohmrow", "fast-paced", "high-cps"],
+            "showcase": "https://youtu.be/K7VaF6NFZBQ",
+            "xp": {
+                "chokepoints": 2,
+                "duals": 0,
+                "fastPaced": 3,
+                "cps": 3,
+                "memory": 2,
+                "nerve": 1,
+                "ship": 2,
+                "swing": 0,
+                "timings": 2,
+                "wave": 0
+            },
+            "startpos-copy": 153058951
         },
         "14850167": {
             "name": "Horizon",
@@ -12284,6 +12238,82 @@
             "skillsets": ["sp-stephen", "sp-hydra"],
             "showcase": "https://youtu.be/VdKCf_ddjHs",
             "startpos-copy": 0
+        },
+        "139909378": {
+            "name": "Ninerik",
+            "difficulty": 1,
+            "skillsets": ["fast-paced", "high-cps"],
+            "showcase": "https://youtu.be/dIURx8j7iJQ",
+            "xp": {
+                "chokepoints": 2,
+                "duals": 0,
+                "fastPaced": 3,
+                "cps": 3,
+                "memory": 2,
+                "nerve": 1,
+                "ship": 1,
+                "swing": 0,
+                "timings": 2,
+                "wave": 2
+            },
+            "startpos-copy": 153058853
+        },
+        "96068816": {
+            "name": "CELESTIA",
+            "difficulty": 1,
+            "skillsets": ["ship", "fast-paced"],
+            "showcase": "https://youtu.be/EGwkXSeVRRk",
+            "xp": {
+                "chokepoints": 2,
+                "duals": 0,
+                "fastPaced": 3,
+                "cps": 1,
+                "memory": 1,
+                "nerve": 1,
+                "ship": 3,
+                "swing": 0,
+                "timings": 0,
+                "wave": 0
+            },
+            "startpos-copy": 153058886
+        },
+        "149408336": {
+            "name": "Short Circuit",
+            "difficulty": 1,
+            "skillsets": ["memory"],
+            "showcase": "https://youtu.be/snRk5EEGib4",
+            "xp": {
+                "chokepoints": 1,
+                "duals": 0,
+                "fastPaced": 2,
+                "cps": 1,
+                "memory": 3,
+                "nerve": 2,
+                "ship": 1,
+                "swing": 0,
+                "timings": 2,
+                "wave": 1
+            },
+            "startpos-copy": 154140119
+        },
+        "79655559": {
+            "name": "Hydrangea",
+            "difficulty": 1,
+            "skillsets": ["flow"],
+            "showcase": "https://youtu.be/JVyhBhsmkZo",
+            "xp": {
+                "chokepoints": 2,
+                "duals": 1,
+                "fastPaced": 2,
+                "cps": 1,
+                "memory": 2,
+                "nerve": 2,
+                "ship": 2,
+                "swing": 0,
+                "timings": 2,
+                "wave": 1
+            },
+            "startpos-copy": 152573385
         }
     },
     "skillset-data": {
