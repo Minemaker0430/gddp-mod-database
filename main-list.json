@@ -678,6 +678,28 @@
         }
     }],
     "monthly": [{
+        "name": "The 2017 Party Pack",
+        "description": "Weve gathered some bangers from 10 years ago to coincide with the upcoming 10th anniversary of 2.1 (GDDP Monthly Pack for January 2027)",
+        "sprite": "DP_January",
+        "month": 1,
+        "year": 2027,
+        "levelIDs": [36748147, 41504931, 38611794, 40533187, 29374473, 39242117],
+        "textEffects": {
+            "textColor": {
+                "r": 255,
+                "g": 23,
+                "b": 232
+            },
+            "gradientColor": {
+                "r": 0,
+                "g": 255,
+                "b": 231
+            },
+            "gradient": true,
+            "stars": true,
+            "gradientType": "horizontal"
+        }
+    }, {
         "name": "The Recap Pack",
         "description": "12 packs deep into 2026, heres some new levels from our favourites! (GDDP Monthly Pack for December 2026)",
         "sprite": "DP_December",
@@ -1209,7 +1231,7 @@
         "year": 2022,
         "levelIDs": [69601365, 8469744, 5875660, 29917082, 10505306, 61997741]
     }],
-    "database-version": 333,
+    "database-version": 335,
     "level-data": {
         "65765662": {
             "name": "iS",
@@ -12320,6 +12342,48 @@
                 "wave": 1
             },
             "startpos-copy": 152573385
+        },
+        "39242117": {
+            "name": "night party",
+            "difficulty": 5,
+            "skillsets": ["nerve-control", "chokepoints"],
+            "showcase": "",
+            "startpos-copy": 0
+        },
+        "29374473": {
+            "name": "Gust Dive",
+            "difficulty": 3,
+            "skillsets": ["learny"],
+            "showcase": "",
+            "startpos-copy": 0
+        },
+        "40533187": {
+            "name": "Fiesta",
+            "difficulty": 2,
+            "skillsets": ["learny", "ship"],
+            "showcase": "https://youtu.be/ZY8ivwH1VbQ",
+            "startpos-copy": 0
+        },
+        "38611794": {
+            "name": "Deaths Grasp",
+            "difficulty": 1,
+            "skillsets": ["fast-paced", "duals"],
+            "showcase": "https://youtu.be/8rhWsn8NGK0",
+            "startpos-copy": 0
+        },
+        "41504931": {
+            "name": "Oblivious",
+            "difficulty": 0,
+            "skillsets": ["duals"],
+            "showcase": "https://youtu.be/1I4LCHcFkLk",
+            "startpos-copy": 0
+        },
+        "36748147": {
+            "name": "darker drop",
+            "difficulty": 0,
+            "skillsets": ["overall"],
+            "showcase": "https://youtu.be/h6pK_HQUdyA",
+            "startpos-copy": 0
         }
     },
     "skillset-data": {
